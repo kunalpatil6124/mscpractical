@@ -2,31 +2,31 @@
 <html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ETXYWYEDQK"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-ETXYWYEDQK');
-  </script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ETXYWYEDQK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-ETXYWYEDQK');
+</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="repo-owner" content="kunalpatil6124" />
 
-  <title>MSc Computer Networks Practicals | Student Hub</title>
+  <title>Computer Networks Practicals | Student Hub</title>
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <!-- Site stylesheet -->
   <link rel="stylesheet" href="../css/style.css" />
-  <link rel="stylesheet" href="cn.css" />
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9010098237879156" crossorigin="anonymous"></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9010098237879156" crossorigin="anonymous">
+</script>
 </head>
-
 <body>
   <!-- Floating Header -->
   <header class="site-header reveal">
@@ -37,190 +37,114 @@
       </a>
       <nav class="nav">
         <a href="../index.html">Home</a>
-        <a href="practicals.html" class="active-nav">Interactive Lab</a>
-        <a href="../ai-practical/index.html">AI Practical</a>
-        <a href="../cct-practical/index.html">CCT Practical</a>
+        <a href="python.html">All CN Codes</a>
+        <a href="../ai-practical/index.html">AI</a>
+        <a href="../cct-practical/index.html">CCT</a>
+        <a href="../DWDM/index.html">DWDM</a>
+        <a href="../angular-practical/index.html">Angular</a>
       </nav>
     </div>
   </header>
 
-  <!-- Main content -->
   <main class="container">
     <section class="hero reveal" style="animation-delay: 0.1s">
       <div class="badge">
         <i data-lucide="network"></i>
-        Socket Programming & Systems
+        Socket Programming
       </div>
-      <h1 class="section-title">Computer Networks Practicals</h1>
-      <p class="lead">Complete academic repository of 8 MSc Computer Networks practical assignments in Python. Explore iterative and concurrent architectures, socket options, multithreading, and protocol implementations.</p>
-
-      <!-- Stats / Quick Info -->
-      <div style="display: flex; justify-content: center; gap: 40px; margin-top: 40px; color: var(--text-dim); flex-wrap: wrap;">
-        <div style="text-align: center;">
-          <h4 style="color: var(--text-bright); font-size: 1.5rem;">8</h4>
-          <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Practicals</span>
-        </div>
-        <div style="text-align: center;">
-          <h4 style="color: var(--text-bright); font-size: 1.5rem;">16</h4>
-          <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Python Programs</span>
-        </div>
-        <div style="text-align: center;">
-          <h4 style="color: var(--text-bright); font-size: 1.5rem;">TCP & UDP</h4>
-          <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Protocols</span>
-        </div>
-        <div style="text-align: center;">
-          <h4 style="color: var(--text-bright); font-size: 1.5rem;">100%</h4>
-          <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Verified Code</span>
-        </div>
-      </div>
-
-      <!-- Prominent Workspace Launch CTA -->
-      <div style="margin-top: 40px;">
-        <a href="practicals.html" class="primary-hero-cta">
-          <i data-lucide="play-circle"></i>
-          <span>Open Full Interactive Code Lab</span>
-          <i data-lucide="arrow-right"></i>
-        </a>
-      </div>
+      <h1 class="section-title">Computer Networks</h1>
+      <p class="lead">Python client-server socket practicals covering iterative &amp; concurrent TCP/UDP echo, multi-client chat, date &amp; time, and file transfer.</p>
     </section>
 
-    <!-- Practicals Grid -->
-    <section class="section-title-box">
-      <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;">
-        <div>
-          <h2>8 Laboratory Assignments</h2>
-          <p style="color: var(--text-dim); font-size: 0.95rem;">Select any practical below to open its dedicated server & client workspace, execution guide, and concepts.</p>
+    <!-- Primary Repository Card -->
+    <section class="option-grid reveal" style="animation-delay: 0.2s">
+      <a class="option" href="python.html">
+        <div class="card-icon-box">
+          <i data-lucide="terminal"></i>
         </div>
-        <div class="title-accent"></div>
-      </div>
+        <div class="badge" style="background: rgba(59, 130, 246, 0.1); color: var(--accent-primary); border-color: rgba(59, 130, 246, 0.2);">
+          Python 3.x &bull; 8 Assignments
+        </div>
+        <h4>View All 8 CN Practicals</h4>
+        <p>Open the complete repository with separate copy-ready Server &amp; Client code cards and expected outputs.</p>
+      </a>
     </section>
 
-    <section class="cards">
-      
-      <a class="card practical-launch-card reveal" href="practicals.html#practical-1">
+    <!-- Direct Jump to Any Assignment -->
+    <section style="margin-top: 72px;">
+      <div class="section-title-box">
+        <h2>Quick Jump to Assignment</h2>
+        <div class="title-accent" style="background: linear-gradient(135deg, #3b82f6, #8b5cf6);"></div>
+      </div>
+      <div class="cards" style="margin-top: 24px;">
+      <a class="card reveal" href="python.html#assi-1">
         <div class="card-icon-box">
-          <i data-lucide="repeat"></i>
+          <i data-lucide="file-code-2"></i>
         </div>
-        <div class="badge badge-tcp">
-          TCP &bull; Iterative Server
-        </div>
-        <h3>Prac 01: TCP Echo Program with Iterative Server</h3>
-        <p>To design and implement an iterative TCP echo server and client in Python using stream sockets (`socket.SOCK_STREAM`), where the server sequ...</p>
-        <div class="card-action-cue">
-          <span>Explore Practical & Code</span>
-          <i data-lucide="arrow-right"></i>
-        </div>
+        <div class="badge" style="">Assi. No. 1 &bull; TCP</div>
+        <h3>TCP Echo (Iterative)</h3>
+        <p>Write an echo program with client and iterative server using TCP.</p>
       </a>
-    
-      <a class="card practical-launch-card reveal" href="practicals.html#practical-2">
+      <a class="card reveal" href="python.html#assi-2">
         <div class="card-icon-box">
-          <i data-lucide="repeat"></i>
+          <i data-lucide="file-code-2"></i>
         </div>
-        <div class="badge badge-udp">
-          UDP &bull; Iterative Server
-        </div>
-        <h3>Prac 02: UDP Echo Program with Iterative Server</h3>
-        <p>To implement an iterative UDP echo server and client using datagram sockets (`socket.SOCK_DGRAM`) demonstrating connectionless communication...</p>
-        <div class="card-action-cue">
-          <span>Explore Practical & Code</span>
-          <i data-lucide="arrow-right"></i>
-        </div>
+        <div class="badge" style="background: rgba(16, 185, 129, 0.1); color: #10b981; border-color: rgba(16, 185, 129, 0.2);">Assi. No. 2 &bull; UDP</div>
+        <h3>UDP Echo (Iterative)</h3>
+        <p>Write an echo program with client and iterative server using UDP.</p>
       </a>
-    
-      <a class="card practical-launch-card reveal" href="practicals.html#practical-3">
+      <a class="card reveal" href="python.html#assi-3">
         <div class="card-icon-box">
-          <i data-lucide="repeat"></i>
+          <i data-lucide="file-code-2"></i>
         </div>
-        <div class="badge badge-tcp">
-          TCP &bull; Concurrent Server (Multi-threaded)
-        </div>
-        <h3>Prac 03: TCP Echo Program with Concurrent Server</h3>
-        <p>To develop a multi-threaded concurrent TCP echo server using Python's `threading` module, allowing multiple simultaneous client sessions to ...</p>
-        <div class="card-action-cue">
-          <span>Explore Practical & Code</span>
-          <i data-lucide="arrow-right"></i>
-        </div>
+        <div class="badge" style="">Assi. No. 3 &bull; TCP</div>
+        <h3>TCP Echo (Concurrent)</h3>
+        <p>Write an echo program with client and concurrent server using TCP.</p>
       </a>
-    
-      <a class="card practical-launch-card reveal" href="practicals.html#practical-4">
+      <a class="card reveal" href="python.html#assi-4">
         <div class="card-icon-box">
-          <i data-lucide="repeat"></i>
+          <i data-lucide="file-code-2"></i>
         </div>
-        <div class="badge badge-udp">
-          UDP &bull; Concurrent Server (Worker Threads)
-        </div>
-        <h3>Prac 04: UDP Echo Program with Concurrent Server</h3>
-        <p>To implement a concurrent UDP echo server where each incoming datagram is handed off to a separate worker thread for processing and reply, p...</p>
-        <div class="card-action-cue">
-          <span>Explore Practical & Code</span>
-          <i data-lucide="arrow-right"></i>
-        </div>
+        <div class="badge" style="background: rgba(16, 185, 129, 0.1); color: #10b981; border-color: rgba(16, 185, 129, 0.2);">Assi. No. 4 &bull; UDP</div>
+        <h3>UDP Echo (Concurrent)</h3>
+        <p>Write an echo program with client and concurrent server using UDP.</p>
       </a>
-    
-      <a class="card practical-launch-card reveal" href="practicals.html#practical-5">
+      <a class="card reveal" href="python.html#assi-5">
         <div class="card-icon-box">
-          <i data-lucide="message-square"></i>
+          <i data-lucide="file-code-2"></i>
         </div>
-        <div class="badge badge-tcp">
-          TCP &bull; Multi-Client Broadcast Application
-        </div>
-        <h3>Prac 05: TCP Client-Server Chat Application</h3>
-        <p>To construct a full-duplex multi-client chat room application using TCP stream sockets, implementing thread synchronization with locks, mess...</p>
-        <div class="card-action-cue">
-          <span>Explore Practical & Code</span>
-          <i data-lucide="arrow-right"></i>
-        </div>
+        <div class="badge" style="">Assi. No. 5 &bull; TCP</div>
+        <h3>TCP Chat App</h3>
+        <p>Write a client and server program for chatting.</p>
       </a>
-    
-      <a class="card practical-launch-card reveal" href="practicals.html#practical-6">
+      <a class="card reveal" href="python.html#assi-6">
         <div class="card-icon-box">
-          <i data-lucide="file-symlink"></i>
+          <i data-lucide="file-code-2"></i>
         </div>
-        <div class="badge badge-tcp">
-          TCP &bull; Client-Server Service (DayTime Protocol)
-        </div>
-        <h3>Prac 06: Retrieve Date and Time Using TCP</h3>
-        <p>To implement a TCP-based Date and Time service (RFC 867 DayTime standard) where the client connects, sends a query request, and the server r...</p>
-        <div class="card-action-cue">
-          <span>Explore Practical & Code</span>
-          <i data-lucide="arrow-right"></i>
-        </div>
+        <div class="badge" style="">Assi. No. 6 &bull; TCP</div>
+        <h3>TCP Date & Time</h3>
+        <p>Write a program to retrieve date and time using TCP.</p>
       </a>
-    
-      <a class="card practical-launch-card reveal" href="practicals.html#practical-7">
+      <a class="card reveal" href="python.html#assi-7">
         <div class="card-icon-box">
-          <i data-lucide="file-symlink"></i>
+          <i data-lucide="file-code-2"></i>
         </div>
-        <div class="badge badge-udp">
-          UDP &bull; Client-Server Service (Connectionless DayTime)
-        </div>
-        <h3>Prac 07: Retrieve Date and Time Using UDP</h3>
-        <p>To develop a connectionless Date and Time retrieval service using UDP datagram sockets, demonstrating minimal overhead network time synchron...</p>
-        <div class="card-action-cue">
-          <span>Explore Practical & Code</span>
-          <i data-lucide="arrow-right"></i>
-        </div>
+        <div class="badge" style="background: rgba(16, 185, 129, 0.1); color: #10b981; border-color: rgba(16, 185, 129, 0.2);">Assi. No. 7 &bull; UDP</div>
+        <h3>UDP Date & Time</h3>
+        <p>Write a program to retrieve date and time using UDP.</p>
       </a>
-    
-      <a class="card practical-launch-card reveal" href="practicals.html#practical-8">
+      <a class="card reveal" href="python.html#assi-8">
         <div class="card-icon-box">
-          <i data-lucide="file-symlink"></i>
+          <i data-lucide="file-code-2"></i>
         </div>
-        <div class="badge badge-tcp">
-          TCP &bull; Binary Stream Protocol (Half-Close)
-        </div>
-        <h3>Prac 08: TCP Client-Server File Transfer</h3>
-        <p>To implement a reliable binary file transfer protocol over TCP sockets, chunking data into fixed-size byte blocks (4096 bytes) and signaling...</p>
-        <div class="card-action-cue">
-          <span>Explore Practical & Code</span>
-          <i data-lucide="arrow-right"></i>
-        </div>
+        <div class="badge" style="">Assi. No. 8 &bull; TCP</div>
+        <h3>TCP File Transfer</h3>
+        <p>Write a client and server program to implement file transfer.</p>
       </a>
-    
+      </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <span class="footer-logo">MSCPRACTICAL</span>

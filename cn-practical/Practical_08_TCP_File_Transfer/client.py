@@ -1,35 +1,25 @@
 import socket
-from pathlib import Path
-
-HOST = "127.0.0.1"
-PORT = 65432
-CHUNK_SIZE = 4096
-OUTPUT_FILE = Path("received_server_file.txt")
 
 
-def receive_file(conn, filename):
-    total_bytes = 0
-    with open(filename, "wb") as file:
+def receive_file(filename, conn):
+    # Receive and write the file content
+    with open(filename, 'wb') as file:
         while True:
-            chunk = conn.recv(CHUNK_SIZE)
-            if not chunk:
+            data = conn.recv(1024)
+            if not data:
                 break
-            file.write(chunk)
-            total_bytes += len(chunk)
-    return total_bytes
+            file.write(data)
 
 
 def main():
-    try:
-        with socket.create_connection((HOST, PORT)) as client:
-            print(f"Connected to file transfer server at {HOST}:{PORT}")
-            total_bytes = receive_file(client, OUTPUT_FILE)
-            print(f"File received successfully: {OUTPUT_FILE.resolve()}")
-            print(f"Total bytes received: {total_bytes}")
-    except ConnectionRefusedError:
-        print("Could not connect. Start the file transfer server first.")
-    except OSError as error:
-        print(f"File transfer error: {error}")
+    host = '127.0.0.1'  # The server's hostname or IP address
+    port = 65432  # The port used by the server
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+        s.connect((host, port))
+        print(f"Connected to server at {host}:{port}")
+        filename = "received_myFile.txt"  # File to save as
+        receive_file(filename, s)
+        print("File received successfully")
 
 
 if __name__ == "__main__":

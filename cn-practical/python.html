@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ETXYWYEDQK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-ETXYWYEDQK');
+</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="repo-owner" content="kunalpatil6124" />
+
+  <title>Computer Networks Practicals | Student Hub</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500&display=swap"
+    rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Site stylesheet -->
+  <link rel="stylesheet" href="../css/style.css" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9010098237879156" crossorigin="anonymous">
+</script>
+  <style>
+    .cn-jump-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 0 auto 56px;
+      padding: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-lg);
+    }
+    .cn-jump-pill {
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 100px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--glass-border);
+      transition: all 0.2s ease;
+    }
+    .cn-jump-pill:hover {
+      color: var(--text-bright);
+      border-color: var(--accent-primary);
+      background: rgba(59, 130, 246, 0.15);
+    }
+    .cn-assignment {
+      scroll-margin-top: 105px;
+      margin-bottom: 64px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--glass-border);
+    }
+    .cn-assignment:last-of-type {
+      border-bottom: none;
+    }
+    .cn-assi-header {
+      margin-bottom: 24px;
+    }
+    .cn-assi-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .cn-assi-title {
+      font-size: 1.55rem;
+      color: var(--text-bright);
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+    .cn-assi-note {
+      font-size: 0.92rem;
+      color: var(--text-main);
+    }
+    .cn-top-link, .cn-nav-link {
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 100px;
+      border: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.03);
+      transition: all 0.2s ease;
+    }
+    .cn-top-link:hover, .cn-nav-link:hover {
+      color: var(--text-bright);
+      border-color: var(--accent-primary);
+      background: rgba(59, 130, 246, 0.15);
+    }
+    .cn-assignment .code-card {
+      margin-bottom: 24px;
+    }
+    .cn-output-card {
+      background: #0d1117;
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      margin-bottom: 24px;
+      overflow: hidden;
+    }
+    .cn-output-summary {
+      background: #161b22;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      color: #c9d1d9;
+      font-size: 0.85rem;
+      font-weight: 600;
+      list-style: none;
+    }
+    .cn-output-summary::-webkit-details-marker {
+      display: none;
+    }
+    .cn-output-hint {
+      font-size: 0.75rem;
+      color: #8b949e;
+    }
+    .cn-output-card[open] .cn-output-summary {
+      border-bottom: 1px solid #30363d;
+    }
+    .cn-output-card pre {
+      padding: 18px 24px;
+    }
+    .cn-output-card code {
+      font-size: 0.88rem;
+      color: #93c5fd;
+    }
+    .cn-assi-footer-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+
+<body id="top">
+  <!-- Floating Header -->
+  <header class="site-header reveal">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <i data-lucide="shield-check"></i>
+        MSCPRACTICAL
+      </a>
+      <nav class="nav">
+        <a href="../index.html">Home</a>
+        <a href="index.html">CN Hub</a>
+        <a href="../ai-practical/index.html">AI</a>
+        <a href="../cct-practical/index.html">CCT</a>
+        <a href="../DWDM/index.html">DWDM</a>
+        <a href="../angular-practical/index.html">Angular</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="reveal" style="animation-delay: 0.1s">
+      <div class="hero">
+        <div class="badge">
+          <i data-lucide="network"></i>
+          Python Socket Programming
+        </div>
+        <h1 class="section-title">CN Practical Repository</h1>
+        <p class="lead">All 8 MSc Computer Networks assignments with corrected, runnable Server &amp; Client programs and expected output.</p>
+      </div>
+
+      <!-- Quick Navigation Bar -->
+      <nav class="cn-jump-bar" aria-label="Jump to Assignment">
+        <a class="cn-jump-pill" href="#assi-1">1. TCP Echo (Iterative)</a>
+        <a class="cn-jump-pill" href="#assi-2">2. UDP Echo (Iterative)</a>
+        <a class="cn-jump-pill" href="#assi-3">3. TCP Echo (Concurrent)</a>
+        <a class="cn-jump-pill" href="#assi-4">4. UDP Echo (Concurrent)</a>
+        <a class="cn-jump-pill" href="#assi-5">5. TCP Chat App</a>
+        <a class="cn-jump-pill" href="#assi-6">6. TCP Date & Time</a>
+        <a class="cn-jump-pill" href="#assi-7">7. UDP Date & Time</a>
+        <a class="cn-jump-pill" href="#assi-8">8. TCP File Transfer</a>
+      </nav>
+
+      <!-- Assignment 1 -->
+      <section class="cn-assignment" id="assi-1">
+        <div class="cn-assi-header">
+          <div class="cn-assi-meta">
+            <span class="badge" style="margin-bottom: 0; ">Assi. No. 1 &bull; TCP</span>
+            <a class="cn-top-link" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="cn-assi-title">1) Write an echo program with client and iterative server using TCP.</h2>
+          <p class="cn-assi-note">Start server.py first in Terminal 1, then run client.py in Terminal 2.</p>
+        </div>
+
+        <!-- Server Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 1 &mdash; Server Code (server.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-1-server">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-1-server">import socket
+
+s = socket.socket()
+s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+s.bind((&quot;localhost&quot;, 9999))
+s.listen(1)
+print(&quot;waiting for a connection...&quot;)
+c, addr = s.accept()
+print(f&quot;connected with {addr}&quot;)
+c.send(&quot;Welcome students&quot;.encode())
+c.close()
+s.close()</code></pre>
+        </div>
+
+        <!-- Client Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 1 &mdash; Client Code (client.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-1-client">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-1-client">import socket
+
+c = socket.socket()
+c.connect((&quot;localhost&quot;, 9999))
+msg = c.recv(1024).decode()
+print(msg)
+c.close()</code></pre>
+        </div>
+
+        <!-- Expected Output -->
+        <details class="cn-output-card">
+          <summary class="cn-output-summary">
+            <span><i data-lucide="terminal" style="width: 15px; height: 15px; vertical-align: -2px; margin-right: 8px;"></i>Expected Output (Server &amp; Client)</span>
+            <span class="cn-output-hint">Click to view</span>
+          </summary>
+          <pre><code id="code-cn-1-output">Server Response:
+waiting for a connection...
+connected with (&#x27;127.0.0.1&#x27;, 56135)
+
+Client Output:
+Welcome students</code></pre>
+        </details>
+
+        <div class="cn-assi-footer-nav">
+          <span></span>
+          <a class="cn-nav-link" href="#top">&uarr; All Assignments</a>
+          <a class="cn-nav-link" href="#assi-2">Assi. No. 2 &rarr;</a>
+        </div>
+      </section>
+      <!-- Assignment 2 -->
+      <section class="cn-assignment" id="assi-2">
+        <div class="cn-assi-header">
+          <div class="cn-assi-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.1); color: #10b981; border-color: rgba(16, 185, 129, 0.2);">Assi. No. 2 &bull; UDP</span>
+            <a class="cn-top-link" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="cn-assi-title">2) Write an echo program with client and iterative server using UDP.</h2>
+          <p class="cn-assi-note">Start server.py first, then run client.py. Press Ctrl+C to stop the server loop.</p>
+        </div>
+
+        <!-- Server Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 2 &mdash; Server Code (server.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-2-server">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-2-server">import socket
+
+s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+s.bind((&quot;localhost&quot;, 9999))
+print(&quot;UDP server waiting...&quot;)
+while True:
+    data, addr = s.recvfrom(1024)
+    s.sendto(data, addr)  # echo back</code></pre>
+        </div>
+
+        <!-- Client Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 2 &mdash; Client Code (client.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-2-client">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-2-client">import socket
+
+c = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+c.sendto(b&quot;Hello UDP Server&quot;, (&quot;localhost&quot;, 9999))
+data, _ = c.recvfrom(1024)
+print(&quot;Received:&quot;, data.decode())
+c.close()</code></pre>
+        </div>
+
+        <!-- Expected Output -->
+        <details class="cn-output-card">
+          <summary class="cn-output-summary">
+            <span><i data-lucide="terminal" style="width: 15px; height: 15px; vertical-align: -2px; margin-right: 8px;"></i>Expected Output (Server &amp; Client)</span>
+            <span class="cn-output-hint">Click to view</span>
+          </summary>
+          <pre><code id="code-cn-2-output">Server Response:
+UDP server waiting...
+
+Client Output:
+Received: Hello UDP Server</code></pre>
+        </details>
+
+        <div class="cn-assi-footer-nav">
+          <a class="cn-nav-link" href="#assi-1">&larr; Assi. No. 1</a>
+          <a class="cn-nav-link" href="#top">&uarr; All Assignments</a>
+          <a class="cn-nav-link" href="#assi-3">Assi. No. 3 &rarr;</a>
+        </div>
+      </section>
+      <!-- Assignment 3 -->
+      <section class="cn-assignment" id="assi-3">
+        <div class="cn-assi-header">
+          <div class="cn-assi-meta">
+            <span class="badge" style="margin-bottom: 0; ">Assi. No. 3 &bull; TCP</span>
+            <a class="cn-top-link" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="cn-assi-title">3) Write an echo program with client and concurrent server using TCP.</h2>
+          <p class="cn-assi-note">Uses localhost so it runs directly on one PC. Replace "localhost" with the server's LAN IP to test across two machines.</p>
+        </div>
+
+        <!-- Server Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 3 &mdash; Server Code (server.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-3-server">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-3-server">import socket
+import threading
+
+server = socket.socket()
+server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+server.bind((&quot;localhost&quot;, 9999))  # Use server IP on separate PCs
+server.listen()
+print(&quot;TCP Concurrent Server is listening...&quot;)
+
+
+def handle_client(conn, addr):
+    print(f&quot;Connected by {addr}&quot;)
+    conn.send(b&quot;Welcome to the server!&quot;)
+    msg = conn.recv(1024).decode()
+    print(f&quot;Received from {addr}: {msg}&quot;)
+    conn.close()
+
+
+while True:
+    conn, addr = server.accept()
+    threading.Thread(target=handle_client, args=(conn, addr)).start()</code></pre>
+        </div>
+
+        <!-- Client Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 3 &mdash; Client Code (client.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-3-client">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-3-client">import socket
+
+c = socket.socket()
+c.connect((&quot;localhost&quot;, 9999))  # Use server IP on separate PCs
+msg = c.recv(1024).decode()
+print(msg)
+c.send(&quot;Hello Server&quot;.encode())
+c.close()</code></pre>
+        </div>
+
+        <!-- Expected Output -->
+        <details class="cn-output-card">
+          <summary class="cn-output-summary">
+            <span><i data-lucide="terminal" style="width: 15px; height: 15px; vertical-align: -2px; margin-right: 8px;"></i>Expected Output (Server &amp; Client)</span>
+            <span class="cn-output-hint">Click to view</span>
+          </summary>
+          <pre><code id="code-cn-3-output">Server Response:
+TCP Concurrent Server is listening...
+Connected by (&#x27;127.0.0.1&#x27;, 52594)
+Received from (&#x27;127.0.0.1&#x27;, 52594): Hello Server
+
+Client Output:
+Welcome to the server!</code></pre>
+        </details>
+
+        <div class="cn-assi-footer-nav">
+          <a class="cn-nav-link" href="#assi-2">&larr; Assi. No. 2</a>
+          <a class="cn-nav-link" href="#top">&uarr; All Assignments</a>
+          <a class="cn-nav-link" href="#assi-4">Assi. No. 4 &rarr;</a>
+        </div>
+      </section>
+      <!-- Assignment 4 -->
+      <section class="cn-assignment" id="assi-4">
+        <div class="cn-assi-header">
+          <div class="cn-assi-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.1); color: #10b981; border-color: rgba(16, 185, 129, 0.2);">Assi. No. 4 &bull; UDP</span>
+            <a class="cn-top-link" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="cn-assi-title">4) Write an echo program with client and concurrent server using UDP.</h2>
+          <p class="cn-assi-note">Uses localhost so it runs directly on one PC. Replace "localhost" with the server's LAN IP to test across two machines.</p>
+        </div>
+
+        <!-- Server Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 4 &mdash; Server Code (server.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-4-server">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-4-server">import socket
+import threading
+
+s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+s.bind((&quot;localhost&quot;, 9999))  # Use server IP on separate PCs
+print(&quot;UDP Server is listening...&quot;)
+
+
+def handle_client(data, addr, sock):
+    print(f&quot;Received from {addr}: {data.decode()}&quot;)
+    sock.sendto(b&quot;Hello from UDP Concurrent Server&quot;, addr)
+
+
+while True:
+    data, addr = s.recvfrom(1024)
+    threading.Thread(target=handle_client, args=(data, addr, s)).start()</code></pre>
+        </div>
+
+        <!-- Client Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 4 &mdash; Client Code (client.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-4-client">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-4-client">import socket
+
+c = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+c.sendto(b&quot;Hello UDP Server&quot;, (&quot;localhost&quot;, 9999))  # Use server IP on separate PCs
+data, _ = c.recvfrom(1024)
+print(&quot;Received:&quot;, data.decode())
+c.close()</code></pre>
+        </div>
+
+        <!-- Expected Output -->
+        <details class="cn-output-card">
+          <summary class="cn-output-summary">
+            <span><i data-lucide="terminal" style="width: 15px; height: 15px; vertical-align: -2px; margin-right: 8px;"></i>Expected Output (Server &amp; Client)</span>
+            <span class="cn-output-hint">Click to view</span>
+          </summary>
+          <pre><code id="code-cn-4-output">Server Response:
+UDP Server is listening...
+Received from (&#x27;127.0.0.1&#x27;, 62302): Hello UDP Server
+
+Client Output:
+Received: Hello from UDP Concurrent Server</code></pre>
+        </details>
+
+        <div class="cn-assi-footer-nav">
+          <a class="cn-nav-link" href="#assi-3">&larr; Assi. No. 3</a>
+          <a class="cn-nav-link" href="#top">&uarr; All Assignments</a>
+          <a class="cn-nav-link" href="#assi-5">Assi. No. 5 &rarr;</a>
+        </div>
+      </section>
+      <!-- Assignment 5 -->
+      <section class="cn-assignment" id="assi-5">
+        <div class="cn-assi-header">
+          <div class="cn-assi-meta">
+            <span class="badge" style="margin-bottom: 0; ">Assi. No. 5 &bull; TCP</span>
+            <a class="cn-top-link" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="cn-assi-title">5) Write a client and server program for chatting.</h2>
+          <p class="cn-assi-note">Start server.py once, then open two or more terminals running client.py to chat between clients.</p>
+        </div>
+
+        <!-- Server Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 5 &mdash; Server Code (server.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-5-server">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-5-server">import socket
+import threading
+
+clients = []
+
+
+def handle_client(client_socket, client_address):
+    print(f&quot;New connection: {client_address}&quot;)
+    while True:
+        try:
+            # Receive message from the client
+            message = client_socket.recv(1024).decode(&#x27;utf-8&#x27;)
+            if not message:
+                break
+            print(f&quot;{client_address} says: {message}&quot;)
+            # Broadcast the message to all connected clients
+            broadcast_message(f&quot;{client_address} says: {message}&quot;, client_socket)
+        except:
+            break
+    if client_socket in clients:
+        clients.remove(client_socket)
+    client_socket.close()
+
+
+def broadcast_message(message, sender_socket):
+    for client in list(clients):
+        if client != sender_socket:
+            try:
+                client.send(message.encode(&#x27;utf-8&#x27;))
+            except:
+                client.close()
+                if client in clients:
+                    clients.remove(client)
+
+
+def start_server(host=&#x27;127.0.0.1&#x27;, port=65432):
+    server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    server_socket.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    server_socket.bind((host, port))
+    server_socket.listen()
+    print(f&quot;Server started on {host}:{port}&quot;)
+    while True:
+        client_socket, client_address = server_socket.accept()
+        clients.append(client_socket)
+        # Start a new thread for each client
+        client_thread = threading.Thread(target=handle_client, args=(client_socket, client_address))
+        client_thread.start()
+
+
+if __name__ == &quot;__main__&quot;:
+    start_server()</code></pre>
+        </div>
+
+        <!-- Client Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 5 &mdash; Client Code (client.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-5-client">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-5-client">import socket
+import threading
+
+
+def receive_messages(client_socket):
+    while True:
+        try:
+            message = client_socket.recv(1024).decode(&#x27;utf-8&#x27;)
+            if not message:
+                break
+            print(message)
+        except:
+            print(&quot;An error occurred. Exiting...&quot;)
+            client_socket.close()
+            break
+
+
+def send_messages(client_socket):
+    while True:
+        try:
+            message = input(&quot;&quot;)
+            if message:
+                client_socket.send(message.encode(&#x27;utf-8&#x27;))
+        except (EOFError, OSError):
+            break
+
+
+def start_client(host=&#x27;127.0.0.1&#x27;, port=65432):
+    client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    client_socket.connect((host, port))
+    receive_thread = threading.Thread(target=receive_messages, args=(client_socket,))
+    receive_thread.start()
+    send_thread = threading.Thread(target=send_messages, args=(client_socket,))
+    send_thread.start()
+
+
+if __name__ == &quot;__main__&quot;:
+    start_client()</code></pre>
+        </div>
+
+        <!-- Expected Output -->
+        <details class="cn-output-card">
+          <summary class="cn-output-summary">
+            <span><i data-lucide="terminal" style="width: 15px; height: 15px; vertical-align: -2px; margin-right: 8px;"></i>Expected Output (Server &amp; Client)</span>
+            <span class="cn-output-hint">Click to view</span>
+          </summary>
+          <pre><code id="code-cn-5-output">Server Response:
+Server started on 127.0.0.1:65432
+New connection: (&#x27;127.0.0.1&#x27;, 55430)
+(&#x27;127.0.0.1&#x27;, 55430) says: Hii
+(&#x27;127.0.0.1&#x27;, 55430) says: I am Chatbot
+
+Client Output:
+Hii
+I am Chatbot</code></pre>
+        </details>
+
+        <div class="cn-assi-footer-nav">
+          <a class="cn-nav-link" href="#assi-4">&larr; Assi. No. 4</a>
+          <a class="cn-nav-link" href="#top">&uarr; All Assignments</a>
+          <a class="cn-nav-link" href="#assi-6">Assi. No. 6 &rarr;</a>
+        </div>
+      </section>
+      <!-- Assignment 6 -->
+      <section class="cn-assignment" id="assi-6">
+        <div class="cn-assi-header">
+          <div class="cn-assi-meta">
+            <span class="badge" style="margin-bottom: 0; ">Assi. No. 6 &bull; TCP</span>
+            <a class="cn-top-link" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="cn-assi-title">6) Write a program to retrieve date and time using TCP.</h2>
+          <p class="cn-assi-note">Run server.py first, then run client.py to fetch the current server date and time.</p>
+        </div>
+
+        <!-- Server Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 6 &mdash; Server Code (server.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-6-server">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-6-server">import socket
+import datetime
+
+s = socket.socket()
+s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+s.bind((&#x27;localhost&#x27;, 9999))
+s.listen(1)
+print(&quot;Server listening&quot;)
+c, a = s.accept()
+c.recv(1024)
+c.send(datetime.datetime.now().strftime(&quot;%y-%m-%d %H:%M:%S&quot;).encode())
+c.close()
+s.close()</code></pre>
+        </div>
+
+        <!-- Client Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 6 &mdash; Client Code (client.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-6-client">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-6-client">import socket
+
+c = socket.socket()
+c.connect((&#x27;localhost&#x27;, 9999))
+c.send(b&quot;DateTime&quot;)
+print(&quot;Received:&quot;, c.recv(1024).decode())
+c.close()</code></pre>
+        </div>
+
+        <!-- Expected Output -->
+        <details class="cn-output-card">
+          <summary class="cn-output-summary">
+            <span><i data-lucide="terminal" style="width: 15px; height: 15px; vertical-align: -2px; margin-right: 8px;"></i>Expected Output (Server &amp; Client)</span>
+            <span class="cn-output-hint">Click to view</span>
+          </summary>
+          <pre><code id="code-cn-6-output">Server Response:
+Server listening
+
+Client Output:
+Received: 26-12-15 21:14:55</code></pre>
+        </details>
+
+        <div class="cn-assi-footer-nav">
+          <a class="cn-nav-link" href="#assi-5">&larr; Assi. No. 5</a>
+          <a class="cn-nav-link" href="#top">&uarr; All Assignments</a>
+          <a class="cn-nav-link" href="#assi-7">Assi. No. 7 &rarr;</a>
+        </div>
+      </section>
+      <!-- Assignment 7 -->
+      <section class="cn-assignment" id="assi-7">
+        <div class="cn-assi-header">
+          <div class="cn-assi-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.1); color: #10b981; border-color: rgba(16, 185, 129, 0.2);">Assi. No. 7 &bull; UDP</span>
+            <a class="cn-top-link" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="cn-assi-title">7) Write a program to retrieve date and time using UDP.</h2>
+          <p class="cn-assi-note">Run server.py first, then run client.py to receive the formatted timestamp via UDP.</p>
+        </div>
+
+        <!-- Server Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 7 &mdash; Server Code (server.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-7-server">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-7-server">import socket
+from datetime import datetime
+
+with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
+    s.bind((&quot;localhost&quot;, 9999))
+    print(&quot;UDP DateTime server is listening&quot;)
+    data, addr = s.recvfrom(1024)
+    # print(f&quot;Received request from {addr}&quot;)
+    DateTime = datetime.now().strftime(&quot;%y-%m-%d %H:%M:%S&quot;)
+    s.sendto(DateTime.encode(), addr)</code></pre>
+        </div>
+
+        <!-- Client Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 7 &mdash; Client Code (client.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-7-client">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-7-client">import socket
+
+with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as c:
+    c.sendto(b&quot;Give me Current Date and Time&quot;, (&quot;localhost&quot;, 9999))
+    data, addr = c.recvfrom(1024)
+    print(f&quot;Received Date &amp; Time from: {data.decode()}&quot;)</code></pre>
+        </div>
+
+        <!-- Expected Output -->
+        <details class="cn-output-card">
+          <summary class="cn-output-summary">
+            <span><i data-lucide="terminal" style="width: 15px; height: 15px; vertical-align: -2px; margin-right: 8px;"></i>Expected Output (Server &amp; Client)</span>
+            <span class="cn-output-hint">Click to view</span>
+          </summary>
+          <pre><code id="code-cn-7-output">Server Response:
+UDP DateTime server is listening
+
+Client Output:
+Received Date &amp; Time from: 26-12-15 21:14:56</code></pre>
+        </details>
+
+        <div class="cn-assi-footer-nav">
+          <a class="cn-nav-link" href="#assi-6">&larr; Assi. No. 6</a>
+          <a class="cn-nav-link" href="#top">&uarr; All Assignments</a>
+          <a class="cn-nav-link" href="#assi-8">Assi. No. 8 &rarr;</a>
+        </div>
+      </section>
+      <!-- Assignment 8 -->
+      <section class="cn-assignment" id="assi-8">
+        <div class="cn-assi-header">
+          <div class="cn-assi-meta">
+            <span class="badge" style="margin-bottom: 0; ">Assi. No. 8 &bull; TCP</span>
+            <a class="cn-top-link" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="cn-assi-title">8) Write a client and server program to implement file transfer.</h2>
+          <p class="cn-assi-note">Server creates myFile.txt and sends it over TCP; client saves it as received_myFile.txt in the current folder.</p>
+        </div>
+
+        <!-- Server Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 8 &mdash; Server Code (server.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-8-server">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-8-server">import socket
+
+
+def write_and_send_file(filename, conn):
+    # Write some data to the file
+    with open(filename, &#x27;w&#x27;) as file:
+        file.write(&quot;Hello, this is the data written by the server.\n&quot;)
+        file.write(&quot;This file will be sent to the client.\n&quot;)
+    # Now, send the file
+    with open(filename, &#x27;rb&#x27;) as file:
+        data = file.read()
+        conn.sendall(data)
+
+
+def main():
+    host = &#x27;127.0.0.1&#x27;  # Localhost
+    port = 65432  # Arbitrary non-privileged port
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+        s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        s.bind((host, port))
+        s.listen()
+        print(f&quot;Server listening on {host}:{port}&quot;)
+        conn, addr = s.accept()
+        with conn:
+            print(f&quot;Connected by {addr}&quot;)
+            filename = &quot;myFile.txt&quot;  # File to create and send
+            write_and_send_file(filename, conn)
+            print(&quot;File written and sent successfully&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()</code></pre>
+        </div>
+
+        <!-- Client Code -->
+        <div class="code-card">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Assi 8 &mdash; Client Code (client.py)</div>
+            <button class="copy-btn" data-copy-target="code-cn-8-client">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-cn-8-client">import socket
+
+
+def receive_file(filename, conn):
+    # Receive and write the file content
+    with open(filename, &#x27;wb&#x27;) as file:
+        while True:
+            data = conn.recv(1024)
+            if not data:
+                break
+            file.write(data)
+
+
+def main():
+    host = &#x27;127.0.0.1&#x27;  # The server&#x27;s hostname or IP address
+    port = 65432  # The port used by the server
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+        s.connect((host, port))
+        print(f&quot;Connected to server at {host}:{port}&quot;)
+        filename = &quot;received_myFile.txt&quot;  # File to save as
+        receive_file(filename, s)
+        print(&quot;File received successfully&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()</code></pre>
+        </div>
+
+        <!-- Expected Output -->
+        <details class="cn-output-card">
+          <summary class="cn-output-summary">
+            <span><i data-lucide="terminal" style="width: 15px; height: 15px; vertical-align: -2px; margin-right: 8px;"></i>Expected Output (Server &amp; Client)</span>
+            <span class="cn-output-hint">Click to view</span>
+          </summary>
+          <pre><code id="code-cn-8-output">Server Response:
+Server listening on 127.0.0.1:65432
+Connected by (&#x27;127.0.0.1&#x27;, 31632)
+File written and sent successfully
+
+Client Output:
+Connected to server at 127.0.0.1:65432
+File received successfully</code></pre>
+        </details>
+
+        <div class="cn-assi-footer-nav">
+          <a class="cn-nav-link" href="#assi-7">&larr; Assi. No. 7</a>
+          <a class="cn-nav-link" href="#top">&uarr; All Assignments</a>
+          <span></span>
+        </div>
+      </section>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="footer-logo">MSCPRACTICAL</span>
+      <p>&copy; 2026 Developed by <strong style="color: var(--text-bright);">Kunal Patil</strong>. Built for Academic
+        Excellence.</p>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+
+</html>

@@ -1,63 +1,38 @@
 import socket
 import threading
 
-HOST = "127.0.0.1"
-PORT = 65432
-
 
 def receive_messages(client_socket):
-    reader = client_socket.makefile("r", encoding="utf-8", newline="\n")
-    try:
-        for line in reader:
-            print("\n" + line.rstrip("\r\n"))
-            print("> ", end="", flush=True)
-    except (ConnectionError, OSError, UnicodeError):
-        pass
-    finally:
-        reader.close()
-        print("\nDisconnected from chat server.")
-
-
-def main():
-    try:
-        client_socket = socket.create_connection((HOST, PORT))
-    except ConnectionRefusedError:
-        print("Could not connect. Start the chat server first.")
-        return
-    except OSError as error:
-        print(f"Network error: {error}")
-        return
-
-    print(f"Connected to chat server at {HOST}:{PORT}")
-    print("Type /quit to leave the chat.")
-
-    receive_thread = threading.Thread(
-        target=receive_messages,
-        args=(client_socket,),
-        daemon=True,
-    )
-    receive_thread.start()
-
-    try:
-        while True:
-            message = input("> ")
-            client_socket.sendall((message + "\n").encode("utf-8"))
-            if message.lower() == "/quit":
+    while True:
+        try:
+            message = client_socket.recv(1024).decode('utf-8')
+            if not message:
                 break
-    except (EOFError, KeyboardInterrupt):
+            print(message)
+        except:
+            print("An error occurred. Exiting...")
+            client_socket.close()
+            break
+
+
+def send_messages(client_socket):
+    while True:
         try:
-            client_socket.sendall(b"/quit\n")
-        except OSError:
-            pass
-    except OSError as error:
-        print(f"Network error: {error}")
-    finally:
-        try:
-            client_socket.shutdown(socket.SHUT_RDWR)
-        except OSError:
-            pass
-        client_socket.close()
+            message = input("")
+            if message:
+                client_socket.send(message.encode('utf-8'))
+        except (EOFError, OSError):
+            break
+
+
+def start_client(host='127.0.0.1', port=65432):
+    client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    client_socket.connect((host, port))
+    receive_thread = threading.Thread(target=receive_messages, args=(client_socket,))
+    receive_thread.start()
+    send_thread = threading.Thread(target=send_messages, args=(client_socket,))
+    send_thread.start()
 
 
 if __name__ == "__main__":
-    main()
+    start_client()

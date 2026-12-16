@@ -40,7 +40,9 @@
         MSCPRACTICAL
       </a>
       <nav class="nav">
-        <a href="cn-practical/index.html">CN</a>
+        <a href="#msc-year-2">2nd Year</a>
+        <a href="#msc-year-1">1st Year</a>
+        <a href="cn-practical/index.html">NP</a>
         <a href="dip-practical/index.html">DIP</a>
         <a href="ai-practical/index.html">AI</a>
         <a href="cct-practical/index.html">CCT</a>
@@ -60,10 +62,14 @@
         M.Sc. Computer Science Hub
       </div>
       <h1 id="site-title">Student Practical Hub</h1>
-      <p class="lead">The complete repository for Computer Networks, Digital Image Processing, AI, Cloud Technologies, Angular, Web Analytics, and Data Mining practicals. Designed for speed, readability, and exam readiness.</p>
+      <p class="lead">Organized by academic year across M.Sc. 2nd Year (NP &amp; DIP) and M.Sc. 1st Year (AI, Cloud, Data Mining, Angular &amp; Web Analytics). Built for fast reading, one-click copy, and exam prep.</p>
 
       <!-- Stats / Quick Info -->
       <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-value">2</span>
+          <span class="stat-label">M.Sc. Years</span>
+        </div>
         <div class="stat-item">
           <span class="stat-value">7</span>
           <span class="stat-label">Subjects</span>
@@ -72,107 +78,148 @@
           <span class="stat-value">50+</span>
           <span class="stat-label">Programs</span>
         </div>
-        <div class="stat-item">
-          <span class="stat-value">1-Click</span>
-          <span class="stat-label">Copy Ready</span>
+      </div>
+
+      <!-- Interactive Year Filter -->
+      <div>
+        <div class="year-tabs" role="tablist" aria-label="Filter subjects by M.Sc. year">
+          <button type="button" class="year-tab active" data-year-filter="all">All Years (7)</button>
+          <button type="button" class="year-tab" data-year-filter="year-2">M.Sc. 2nd Year (2)</button>
+          <button type="button" class="year-tab" data-year-filter="year-1">M.Sc. 1st Year (5)</button>
         </div>
       </div>
     </section>
 
-    <!-- Cards Section -->
-    <section class="cards">
-      <!-- Computer Networks Practical -->
-      <a class="card reveal" href="cn-practical/index.html" style="animation-delay: 0.12s">
-        <div class="card-icon-box">
-          <i data-lucide="network"></i>
+    <!-- M.Sc. 2nd Year Section -->
+    <section class="year-section reveal" id="msc-year-2" data-year="year-2" style="animation-delay: 0.14s">
+      <div class="year-header">
+        <div class="year-header-left">
+          <span class="badge" style="background: rgba(6, 182, 212, 0.12); color: #22d3ee; border-color: rgba(6, 182, 212, 0.25);">
+            <i data-lucide="graduation-cap"></i>
+            M.Sc. Part II &bull; 2nd Year
+          </span>
+          <h2 class="year-title">M.Sc. 2nd Year Subjects</h2>
+          <p class="year-subtitle">Network Programming (NP) and Digital Image Processing (DIP) Python lab practicals.</p>
         </div>
-        <div class="badge"
-          style="background: rgba(59, 130, 246, 0.12); color: #60a5fa; border-color: rgba(59, 130, 246, 0.25);">
-          Socket Programming
-        </div>
-        <h3>Computer Networks</h3>
-        <p>8 MSc practicals: Iterative &amp; concurrent TCP/UDP servers, multi-client chat, date-time, and file transfer.</p>
-        <span class="card-cue">Explore Practicals <i data-lucide="arrow-right"></i></span>
-      </a>
+        <span class="year-count">2 Subjects &bull; 22 Programs</span>
+      </div>
 
-      <!-- Digital Image Processing Practical -->
-      <a class="card reveal" href="dip-practical/index.html" style="animation-delay: 0.16s">
-        <div class="card-icon-box">
-          <i data-lucide="scan-eye"></i>
-        </div>
-        <div class="badge"
-          style="background: rgba(245, 158, 11, 0.12); color: #f59e0b; border-color: rgba(245, 158, 11, 0.25);">
-          OpenCV &amp; Python
-        </div>
-        <h3>Digital Image Processing</h3>
-        <p>14 DIP practicals: Brightness, transforms, color spaces, spatial/FFT filtering, edges, thresholding &amp; morphology.</p>
-        <span class="card-cue">Explore Practicals <i data-lucide="arrow-right"></i></span>
-      </a>
+      <div class="cards" style="margin-top: 0;">
+        <!-- NP Practical -->
+        <a class="card" href="cn-practical/index.html">
+          <div class="card-icon-box">
+            <i data-lucide="network"></i>
+          </div>
+          <div class="card-badges">
+            <span class="badge" style="background: rgba(6, 182, 212, 0.12); color: #22d3ee; border-color: rgba(6, 182, 212, 0.25);">M.Sc. 2nd Year</span>
+            <span class="badge">Socket Programming</span>
+          </div>
+          <h3>Network Programming (NP)</h3>
+          <p>8 practicals: Iterative &amp; concurrent TCP/UDP echo servers, multi-client chat, date-time, and file transfer.</p>
+          <span class="card-cue">Explore NP Practicals <i data-lucide="arrow-right"></i></span>
+        </a>
 
-      <!-- AI Practical -->
-      <a class="card reveal" href="ai-practical/index.html" style="animation-delay: 0.2s">
-        <div class="card-icon-box">
-          <i data-lucide="brain-circuit"></i>
-        </div>
-        <div class="badge"
-          style="background: rgba(139, 92, 246, 0.12); color: #a78bfa; border-color: rgba(139, 92, 246, 0.25);">
-          Python Core
-        </div>
-        <h3>Artificial Intelligence</h3>
-        <p>Implementation of DFS, BFS, A*, and State Space Search algorithms in Python.</p>
-        <span class="card-cue">Explore Practicals <i data-lucide="arrow-right"></i></span>
-      </a>
+        <!-- DIP Practical -->
+        <a class="card" href="dip-practical/index.html">
+          <div class="card-icon-box">
+            <i data-lucide="scan-eye"></i>
+          </div>
+          <div class="card-badges">
+            <span class="badge" style="background: rgba(6, 182, 212, 0.12); color: #22d3ee; border-color: rgba(6, 182, 212, 0.25);">M.Sc. 2nd Year</span>
+            <span class="badge" style="background: rgba(245, 158, 11, 0.12); color: #f59e0b; border-color: rgba(245, 158, 11, 0.25);">OpenCV &amp; Python</span>
+          </div>
+          <h3>Digital Image Processing (DIP)</h3>
+          <p>14 practicals: Brightness, log &amp; gamma transforms, color spaces, spatial/FFT filtering, edges, thresholding &amp; morphology.</p>
+          <span class="card-cue">Explore DIP Practicals <i data-lucide="arrow-right"></i></span>
+        </a>
+      </div>
+    </section>
 
-      <!-- CCT Practical -->
-      <a class="card reveal" href="cct-practical/index.html" style="animation-delay: 0.24s">
-        <div class="card-icon-box">
-          <i data-lucide="cloud-cog"></i>
+    <!-- M.Sc. 1st Year Section -->
+    <section class="year-section reveal" id="msc-year-1" data-year="year-1" style="animation-delay: 0.2s">
+      <div class="year-header">
+        <div class="year-header-left">
+          <span class="badge" style="background: rgba(139, 92, 246, 0.12); color: #a78bfa; border-color: rgba(139, 92, 246, 0.25);">
+            <i data-lucide="book-open"></i>
+            M.Sc. Part I &bull; 1st Year
+          </span>
+          <h2 class="year-title">M.Sc. 1st Year Subjects</h2>
+          <p class="year-subtitle">Foundational subjects covering AI algorithms, Spring Boot cloud APIs, Weka mining, AngularJS, and analytics.</p>
         </div>
-        <div class="badge">Java / Spring</div>
-        <h3>Cloud Technologies</h3>
-        <p>Advanced Java implementations and Spring Boot architectural patterns for cloud computing.</p>
-        <span class="card-cue">Explore Practicals <i data-lucide="arrow-right"></i></span>
-      </a>
+        <span class="year-count">5 Subjects &bull; 30+ Programs</span>
+      </div>
 
-      <!-- DWDM Practical -->
-      <a class="card reveal" href="DWDM/index.html" style="animation-delay: 0.28s">
-        <div class="card-icon-box">
-          <i data-lucide="bar-chart-3"></i>
-        </div>
-        <div class="badge"
-          style="background: rgba(16, 185, 129, 0.12); color: #10b981; border-color: rgba(16, 185, 129, 0.25);">
-          Weka Analysis
-        </div>
-        <h3>Data Mining</h3>
-        <p>DWDM analytics datasets, classification, and clustering models for Weka environments.</p>
-        <span class="card-cue">Explore Practicals <i data-lucide="arrow-right"></i></span>
-      </a>
+      <div class="cards" style="margin-top: 0;">
+        <!-- AI Practical -->
+        <a class="card" href="ai-practical/index.html">
+          <div class="card-icon-box">
+            <i data-lucide="brain-circuit"></i>
+          </div>
+          <div class="card-badges">
+            <span class="badge" style="background: rgba(139, 92, 246, 0.12); color: #a78bfa; border-color: rgba(139, 92, 246, 0.25);">M.Sc. 1st Year</span>
+            <span class="badge">Python Core</span>
+          </div>
+          <h3>Artificial Intelligence</h3>
+          <p>Implementation of DFS, BFS, A*, Tower of Hanoi, Water Jug, and State Space Search algorithms in Python.</p>
+          <span class="card-cue">Explore AI Practicals <i data-lucide="arrow-right"></i></span>
+        </a>
 
-      <!-- Angular Practical -->
-      <a class="card reveal" href="angular-practical/index.html" style="animation-delay: 0.32s">
-        <div class="card-icon-box">
-          <i data-lucide="layers"></i>
-        </div>
-        <div class="badge" style="background: rgba(244, 63, 94, 0.12); color: #fb7185; border-color: rgba(244, 63, 94, 0.25);">
-          TypeScript
-        </div>
-        <h3>Angular Development</h3>
-        <p>Modern web application development using Angular components and reactive patterns.</p>
-        <span class="card-cue">Explore Practicals <i data-lucide="arrow-right"></i></span>
-      </a>
+        <!-- CCT Practical -->
+        <a class="card" href="cct-practical/index.html">
+          <div class="card-icon-box">
+            <i data-lucide="cloud-cog"></i>
+          </div>
+          <div class="card-badges">
+            <span class="badge" style="background: rgba(139, 92, 246, 0.12); color: #a78bfa; border-color: rgba(139, 92, 246, 0.25);">M.Sc. 1st Year</span>
+            <span class="badge">Java / Spring</span>
+          </div>
+          <h3>Cloud Technologies (CCT)</h3>
+          <p>Advanced Java implementations and Spring Boot REST controller architectural patterns for cloud computing.</p>
+          <span class="card-cue">Explore CCT Practicals <i data-lucide="arrow-right"></i></span>
+        </a>
 
-      <!-- Web Analytics Practical -->
-      <a class="card reveal" href="web-analytics/index.html" style="animation-delay: 0.36s">
-        <div class="card-icon-box">
-          <i data-lucide="pie-chart"></i>
-        </div>
-        <div class="badge" style="background: rgba(6, 182, 212, 0.12); color: #22d3ee; border-color: rgba(6, 182, 212, 0.25);">
-          Data Insights
-        </div>
-        <h3>Web Analytics</h3>
-        <p>User behavior tracking, data extraction from GA4, and traffic analysis visualization.</p>
-        <span class="card-cue">Explore Practicals <i data-lucide="arrow-right"></i></span>
-      </a>
+        <!-- DWDM Practical -->
+        <a class="card" href="DWDM/index.html">
+          <div class="card-icon-box">
+            <i data-lucide="bar-chart-3"></i>
+          </div>
+          <div class="card-badges">
+            <span class="badge" style="background: rgba(139, 92, 246, 0.12); color: #a78bfa; border-color: rgba(139, 92, 246, 0.25);">M.Sc. 1st Year</span>
+            <span class="badge" style="background: rgba(16, 185, 129, 0.12); color: #10b981; border-color: rgba(16, 185, 129, 0.25);">Weka Analysis</span>
+          </div>
+          <h3>Data Mining (DWDM)</h3>
+          <p>DWDM analytics datasets, Apriori association rules, J48 classification, and K-Means clustering for Weka.</p>
+          <span class="card-cue">Explore DWDM Practicals <i data-lucide="arrow-right"></i></span>
+        </a>
+
+        <!-- Angular Practical -->
+        <a class="card" href="angular-practical/index.html">
+          <div class="card-icon-box">
+            <i data-lucide="layers"></i>
+          </div>
+          <div class="card-badges">
+            <span class="badge" style="background: rgba(139, 92, 246, 0.12); color: #a78bfa; border-color: rgba(139, 92, 246, 0.25);">M.Sc. 1st Year</span>
+            <span class="badge" style="background: rgba(244, 63, 94, 0.12); color: #fb7185; border-color: rgba(244, 63, 94, 0.25);">TypeScript / JS</span>
+          </div>
+          <h3>Angular Development</h3>
+          <p>Modern web application development using Angular components, directives, services, and form validation.</p>
+          <span class="card-cue">Explore Angular Practicals <i data-lucide="arrow-right"></i></span>
+        </a>
+
+        <!-- Web Analytics Practical -->
+        <a class="card" href="web-analytics/index.html">
+          <div class="card-icon-box">
+            <i data-lucide="pie-chart"></i>
+          </div>
+          <div class="card-badges">
+            <span class="badge" style="background: rgba(139, 92, 246, 0.12); color: #a78bfa; border-color: rgba(139, 92, 246, 0.25);">M.Sc. 1st Year</span>
+            <span class="badge" style="background: rgba(59, 130, 246, 0.12); color: #60a5fa; border-color: rgba(59, 130, 246, 0.25);">Data Insights</span>
+          </div>
+          <h3>Web Analytics</h3>
+          <p>User behavior tracking, social data mining, GA4 metrics extraction, and traffic segmentation workflows.</p>
+          <span class="card-cue">Explore Analytics Practicals <i data-lucide="arrow-right"></i></span>
+        </a>
+      </div>
     </section>
   </main>
 
@@ -180,14 +227,20 @@
   <footer class="site-footer">
     <div class="container">
       <span class="footer-logo">MSCPRACTICAL</span>
-      <div class="footer-links">
-        <a href="cn-practical/index.html">Computer Networks</a>
-        <a href="dip-practical/index.html">DIP</a>
-        <a href="ai-practical/index.html">AI</a>
-        <a href="cct-practical/index.html">CCT</a>
-        <a href="DWDM/index.html">DWDM</a>
-        <a href="angular-practical/index.html">Angular</a>
-        <a href="web-analytics/index.html">Web Analytics</a>
+      <div class="footer-groups">
+        <div class="footer-group-row">
+          <span class="footer-group-label">M.Sc. 2nd Year</span>
+          <a href="cn-practical/index.html">Network Programming (NP)</a>
+          <a href="dip-practical/index.html">Digital Image Processing (DIP)</a>
+        </div>
+        <div class="footer-group-row">
+          <span class="footer-group-label">M.Sc. 1st Year</span>
+          <a href="ai-practical/index.html">Artificial Intelligence</a>
+          <a href="cct-practical/index.html">Cloud Technologies</a>
+          <a href="DWDM/index.html">Data Mining</a>
+          <a href="angular-practical/index.html">Angular</a>
+          <a href="web-analytics/index.html">Web Analytics</a>
+        </div>
       </div>
       <p>&copy; 2026 Developed by <strong style="color: var(--text-bright);">Kunal Patil</strong>. Built for Academic
         Excellence.</p>

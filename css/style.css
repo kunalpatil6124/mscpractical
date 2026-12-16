@@ -353,6 +353,161 @@ h1, h2, h3, h4 {
   height: 14px;
 }
 
+/* Academic Year Filter & Sections */
+.year-tabs {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+  padding: 6px;
+  background: rgba(15, 22, 40, 0.7);
+  border: 1px solid var(--glass-border);
+  border-radius: 100px;
+}
+
+.year-tab {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-main);
+  padding: 8px 18px;
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.year-tab:hover {
+  color: var(--text-bright);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.year-tab.active {
+  background: var(--grad-primary);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(59, 130, 246, 0.35);
+}
+
+.year-section {
+  margin-top: 56px;
+  scroll-margin-top: 105px;
+}
+
+.year-section.hidden {
+  display: none;
+}
+
+.year-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--glass-border);
+  margin-bottom: 28px;
+}
+
+.year-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.year-header-left .badge {
+  align-self: flex-start;
+  margin-bottom: 4px;
+}
+
+.year-title {
+  font-size: 1.85rem;
+  color: var(--text-bright);
+  line-height: 1.2;
+}
+
+.year-subtitle {
+  color: var(--text-main);
+  font-size: 0.96rem;
+}
+
+.year-count {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-bright);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--glass-border);
+  padding: 6px 14px;
+  border-radius: 100px;
+}
+
+.card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.card-badges .badge {
+  margin-bottom: 0;
+}
+
+.footer-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.footer-group-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  font-size: 0.86rem;
+}
+
+.footer-group-label {
+  font-weight: 800;
+  color: var(--text-bright);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 3px 10px;
+  border-radius: 100px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--glass-border);
+}
+
+.footer-group-row a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.footer-group-row a:hover {
+  color: var(--text-bright);
+}
+
+@media (max-width: 640px) {
+  .year-tabs {
+    border-radius: var(--radius-lg);
+    width: 100%;
+  }
+
+  .year-tab {
+    flex: 1;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+
+  .year-title {
+    font-size: 1.5rem;
+  }
+}
+
 /* Card Evolution */
 .cards, .option-grid {
   display: grid;

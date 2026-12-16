@@ -151,6 +151,33 @@ function initBackToTop() {
   toggle();
 }
 
+function initYearFilter() {
+  const tabs = document.querySelectorAll('.year-tab');
+  const sections = document.querySelectorAll('.year-section');
+  if (!tabs.length || !sections.length) return;
+
+  const applyFilter = (targetYear) => {
+    tabs.forEach(t => t.classList.toggle('active', t.dataset.yearFilter === targetYear));
+    sections.forEach(sec => {
+      const show = targetYear === 'all' || sec.dataset.year === targetYear;
+      sec.classList.toggle('hidden', !show);
+    });
+  };
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      applyFilter(tab.dataset.yearFilter);
+    });
+  });
+
+  // Ensure clicking #msc-year-1 or #msc-year-2 nav anchors shows all sections
+  document.querySelectorAll('a[href="#msc-year-1"], a[href="#msc-year-2"]').forEach(link => {
+    link.addEventListener('click', () => {
+      applyFilter('all');
+    });
+  });
+}
+
 /* ========== Init on DOMContentLoaded ========== */
 document.addEventListener('DOMContentLoaded', () => {
   resolveRepoName();
@@ -158,4 +185,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initActiveNav();
   initSmoothLinks();
   initBackToTop();
+  initYearFilter();
 });

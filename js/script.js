@@ -104,11 +104,29 @@ function initCopyButtons() {
 
 function initActiveNav() {
   const currentUrl = new URL(window.location.href);
+  const currentPath = currentUrl.pathname.replace(/\/index\.html$/, '/');
+  const currentSegs = currentPath.split('/').filter(Boolean);
+  const currentDir = currentSegs.length >= 2 || (currentSegs.length === 1 && !currentPath.endsWith('.html'))
+    ? currentSegs[currentSegs.length - (currentPath.endsWith('.html') ? 2 : 1)]
+    : '';
+
   document.querySelectorAll('.nav a').forEach(link => {
     try {
-      const linkUrl = new URL(link.getAttribute('href'), window.location.href);
-      if (linkUrl.pathname === currentUrl.pathname) {
+      const href = link.getAttribute('href') || '';
+      if (href.startsWith('#')) return;
+      const linkUrl = new URL(href, window.location.href);
+      const linkPath = linkUrl.pathname.replace(/\/index\.html$/, '/');
+      if (linkPath === currentPath) {
         link.classList.add('active');
+        return;
+      }
+      // Highlight subject hub link when viewing a subpage inside that subject directory
+      const linkSegs = linkPath.split('/').filter(Boolean);
+      if (linkSegs.length >= 1 && !linkPath.endsWith('.html')) {
+        const linkDir = linkSegs[linkSegs.length - 1];
+        if (currentDir && linkDir === currentDir && !linkUrl.hash) {
+          link.classList.add('active');
+        }
       }
     } catch (e) { /* ignore */ }
   });

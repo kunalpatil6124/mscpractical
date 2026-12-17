@@ -1,0 +1,1598 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ETXYWYEDQK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-ETXYWYEDQK');
+</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="repo-owner" content="kunalpatil6124" />
+
+  <title>MSc 2nd Year IT C++ Programs | Student Hub</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500&display=swap"
+    rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Site stylesheet -->
+  <link rel="stylesheet" href="../css/style.css" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9010098237879156" crossorigin="anonymous">
+</script>
+  <style>
+    .it-setup-note {
+      max-width: 920px;
+      margin: 0 auto 28px;
+      padding: 16px 22px;
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      border-radius: var(--radius-md);
+      color: var(--text-main);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+    .it-setup-note strong {
+      color: #34d399;
+    }
+    .it-setup-note code {
+      background: rgba(255, 255, 255, 0.06);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.84rem;
+      color: var(--text-bright);
+    }
+    .it-practical {
+      scroll-margin-top: 105px;
+      margin-bottom: 56px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--glass-border);
+    }
+    .it-practical:last-of-type {
+      border-bottom: none;
+    }
+    .it-prac-header {
+      margin-bottom: 20px;
+    }
+    .it-prac-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .it-prac-title {
+      font-size: 1.5rem;
+      color: var(--text-bright);
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+    .it-prac-note {
+      font-size: 0.92rem;
+      color: var(--text-main);
+    }
+    .it-practical .code-card {
+      margin-bottom: 24px;
+    }
+    .it-prac-footer-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+
+<body id="top">
+  <!-- Floating Header -->
+  <header class="site-header reveal">
+    <div class="header-inner">
+      <a class="brand" href="../index.html">
+        <i data-lucide="shield-check"></i>
+        MSCPRACTICAL
+      </a>
+      <nav class="nav">
+        <a href="../index.html">Home</a>
+        <a href="../cn-practical/index.html">NP</a>
+        <a href="../dip-practical/index.html">DIP</a>
+        <a href="../msc-it-practical/index.html">IT (DAA)</a>
+        <a href="../ai-practical/index.html">AI</a>
+        <a href="../cct-practical/index.html">CCT</a>
+        <a href="../DWDM/index.html">DWDM</a>
+        <a href="../angular-practical/index.html">Angular</a>
+        <a href="../web-analytics/index.html">Analytics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="reveal" style="animation-delay: 0.1s">
+      <div class="hero">
+        <div class="badge" style="background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.25);">
+          <i data-lucide="cpu"></i>
+          MSc 2nd Year IT &bull; C++ Repository
+        </div>
+        <h1 class="section-title">MSc 2nd Year IT Programs</h1>
+        <p class="lead">All 11 corrected, runnable C++ Design &amp; Analysis of Algorithms (DAA) assignments (16 complete programs).</p>
+        <div class="hero-actions">
+          <a class="hub-pill" href="index.html">&larr; Back to IT Hub</a>
+          <a class="hub-pill" href="../index.html#msc-year-2-it">MSc 2nd Year IT Section</a>
+        </div>
+      </div>
+
+      <div class="it-setup-note">
+        <strong>Compile &amp; Run Tip:</strong> Save any program as <code>program.cpp</code> and compile with <code>g++ program.cpp -o program &amp;&amp; ./program</code> (or click <strong>How to Run</strong> on any card for VS Code &amp; Jupyter steps).
+      </div>
+
+      <!-- Quick Navigation Bar -->
+      <nav class="jump-bar" aria-label="Jump to Practical">
+        <a class="jump-pill" href="#prac-1">1. Max/Min Heap</a>
+        <a class="jump-pill" href="#prac-2">2. Union & Find</a>
+        <a class="jump-pill" href="#prac-3">3. Min & Max Array</a>
+        <a class="jump-pill" href="#prac-4">4. Binary Search</a>
+        <a class="jump-pill" href="#prac-5">5. Heap & Merge Sort</a>
+        <a class="jump-pill" href="#prac-6">6. Knapsack</a>
+        <a class="jump-pill" href="#prac-7">7. Prim's & Kruskal's</a>
+        <a class="jump-pill" href="#prac-8">8. Floyd-Warshall</a>
+        <a class="jump-pill" href="#prac-9">9. LCS</a>
+        <a class="jump-pill" href="#prac-10">10. BFS & DFS Search</a>
+        <a class="jump-pill" href="#prac-11">11. BFT & DFT</a>
+      </nav>
+
+      <!-- Practical 1 -->
+      <section class="it-practical" id="prac-1">
+        <div class="it-prac-header">
+          <div class="it-prac-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.25);">Practical 1 &bull; Heaps</span>
+            <a class="hub-pill" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="it-prac-title">Practical 1: Write a program for creating max./min. heap using Insert, Adjust / Heapify.</h2>
+          <p class="it-prac-note">Includes both Insert (1A) and Adjust/Heapify (1B). Fixed 1-based array bounds, missing break in switch, missing headers, and CLOCKS_PER_SEC timing. (Flip < to > for Min Heap.)</p>
+        </div>
+
+        <div class="code-card" id="prog-1">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">1(A) Program for Insert &mdash; P01A_Max_Heap_Insert.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-1">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-1">// Practical 1(A): Program for Max Heap using Insert
+#include &lt;iostream&gt;
+#include &lt;cmath&gt;
+#include &lt;cstdlib&gt;
+using namespace std;
+
+void insert(int* arr, int ele, int &amp;size) {
+    size = size + 1;
+    int parent = size / 2;
+    int child = size;
+    while (parent &gt; 0) {
+        if (arr[parent] &lt; ele) {
+            arr[child] = arr[parent];
+            child = parent;
+            parent = parent / 2;
+        } else {
+            break;
+        }
+    }
+    arr[child] = ele;
+}
+
+void print(int* arr, int &amp;size) {
+    for (int i = 1; i &lt;= size; i++) {
+        cout &lt;&lt; arr[i] &lt;&lt; &quot; &quot;;
+    }
+    cout &lt;&lt; endl;
+}
+
+int main() {
+    int len;
+    cout &lt;&lt; &quot;Enter length of the array: - &quot; &lt;&lt; endl;
+    cin &gt;&gt; len;
+    int *arr = new int[len + 1];
+    int ele, no;
+    int size = 0;
+
+    while (true) {
+        cout &lt;&lt; &quot;Enter 1. for insert  2. for printing  3. for exit&quot; &lt;&lt; endl;
+        cin &gt;&gt; no;
+        switch (no) {
+            case 1:
+                if (size &gt;= len) {
+                    cout &lt;&lt; &quot;Heap is full!&quot; &lt;&lt; endl;
+                    break;
+                }
+                cout &lt;&lt; &quot;Enter element you want to insert&quot; &lt;&lt; endl;
+                cin &gt;&gt; ele;
+                insert(arr, ele, size);
+                break;
+            case 2:
+                cout &lt;&lt; &quot;Printing the elements:- &quot; &lt;&lt; endl;
+                print(arr, size);
+                break;
+            case 3:
+                delete[] arr;
+                exit(0);
+            default:
+                cout &lt;&lt; &quot;Invalid choice!&quot; &lt;&lt; endl;
+        }
+    }
+    return 0;
+}</code></pre>
+        </div>
+        <div class="code-card" id="prog-2">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">1(B) Program for Adjust / Heapify &mdash; P01B_Max_Heap_Heapify.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-2">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-2">// Practical 1(B): Program for Max Heap using Adjust / Heapify
+#include &lt;iostream&gt;
+#include &lt;cmath&gt;
+#include &lt;ctime&gt;
+#include &lt;cstdlib&gt;
+#include &lt;utility&gt;
+using namespace std;
+
+void Adjust(int* arr, int i, int n) {
+    int largeChild = 0;
+    int parent = i;
+    bool done = false;
+    while (parent * 2 &lt;= n &amp;&amp; !done) {
+        if (parent * 2 + 1 &lt;= n &amp;&amp; arr[parent * 2] &lt; arr[parent * 2 + 1]) {
+            largeChild = parent * 2 + 1;
+        } else {
+            largeChild = parent * 2;
+        }
+        if (arr[parent] &lt; arr[largeChild]) {
+            swap(arr[parent], arr[largeChild]);
+            parent = largeChild;
+        } else {
+            done = true;
+        }
+    }
+}
+
+void Heapify(int* arr, int n) {
+    for (int i = n / 2; i &gt; 0; i--) {
+        Adjust(arr, i, n);
+    }
+}
+
+void print(int* arr, int len) {
+    for (int i = 1; i &lt;= len; i++) {
+        cout &lt;&lt; arr[i] &lt;&lt; &quot; &quot;;
+    }
+    cout &lt;&lt; endl;
+}
+
+void takeInput(int* arr, int len) {
+    if (len &lt;= 10) {
+        cout &lt;&lt; &quot;Enter &quot; &lt;&lt; len &lt;&lt; &quot; elements:&quot; &lt;&lt; endl;
+        for (int i = 1; i &lt;= len; i++) {
+            cin &gt;&gt; arr[i];
+        }
+    } else {
+        for (int i = 1; i &lt;= len; i++) {
+            arr[i] = rand();
+        }
+    }
+}
+
+int main() {
+    srand(time(0));
+    clock_t start, end;
+    int len;
+    cout &lt;&lt; &quot;Enter length of the array: &quot; &lt;&lt; endl;
+    cin &gt;&gt; len;
+    int *arr = new int[len + 1];
+
+    takeInput(arr, len);
+    start = clock();
+    Heapify(arr, len);
+    end = clock();
+
+    print(arr, len);
+    double time_taken = double(end - start) / CLOCKS_PER_SEC;
+    cout &lt;&lt; &quot;Time required for program to execute is:- &quot; &lt;&lt; time_taken &lt;&lt; &quot; sec&quot; &lt;&lt; endl;
+
+    delete[] arr;
+    return 0;
+}</code></pre>
+        </div>
+
+        <div class="it-prac-footer-nav">
+          <span></span>
+          <a class="hub-pill" href="#top">&uarr; All Practicals</a>
+          <a class="hub-pill" href="#prac-2">Practical 2 &rarr;</a>
+        </div>
+      </section>
+      <!-- Practical 2 -->
+      <section class="it-practical" id="prac-2">
+        <div class="it-prac-header">
+          <div class="it-prac-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.25);">Practical 2 &bull; Disjoint Sets</span>
+            <a class="hub-pill" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="it-prac-title">Practical 2: Write a program to implement union and find operation.</h2>
+          <p class="it-prac-note">Implements weighted Union and collapsing Find (1-based indices 1..n). Fixed self-loop infinite loop when unioning elements in the same set and added <cstdlib>.</p>
+        </div>
+
+        <div class="code-card" id="prog-3">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Union & Find Implementation &mdash; P02_Union_Find.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-3">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-3">// Practical 2: Union and Find Operation (Weighted Union &amp; Collapsing Find)
+#include &lt;iostream&gt;
+#include &lt;cstdlib&gt;
+using namespace std;
+
+int parent[100], a[100], n;
+
+int Find(int i) {
+    int j = i;
+    while (parent[j] &gt; 0) {
+        j = parent[j];
+    }
+    int k = i;
+    while (k != j) {
+        int t = parent[k];
+        parent[k] = j;
+        k = t;
+    }
+    return j;
+}
+
+void Union(int i, int j) {
+    int r1 = Find(i);
+    int r2 = Find(j);
+    if (r1 == r2) {
+        cout &lt;&lt; endl &lt;&lt; &quot;Both nodes are already in the same set. Root:- &quot; &lt;&lt; a[r1] &lt;&lt; endl;
+        return;
+    }
+    int x = parent[r1] + parent[r2];
+    int m;
+    if (parent[r1] &gt; parent[r2]) {
+        parent[r1] = r2;
+        parent[r2] = x;
+        m = r2;
+    } else {
+        parent[r2] = r1;
+        parent[r1] = x;
+        m = r1;
+    }
+    cout &lt;&lt; endl &lt;&lt; &quot;Parent Node:- &quot; &lt;&lt; a[m] &lt;&lt; endl;
+}
+
+int main() {
+    int ch, i, j, k, m;
+    cout &lt;&lt; endl &lt;&lt; &quot;How many elements you want to enter (max 99): - &quot; &lt;&lt; endl;
+    cin &gt;&gt; n;
+    cout &lt;&lt; endl &lt;&lt; &quot;Enter the elements:- &quot; &lt;&lt; endl;
+    for (int idx = 1; idx &lt;= n; idx++) {
+        cin &gt;&gt; a[idx];
+        parent[idx] = -1;
+    }
+
+    while (1) {
+        cout &lt;&lt; &quot;Enter 1 for union  2 for find  3 for exit&quot; &lt;&lt; endl;
+        cin &gt;&gt; ch;
+        switch (ch) {
+            case 1:
+                cout &lt;&lt; endl &lt;&lt; &quot;Enter the Union Node indices i, j (1 to &quot; &lt;&lt; n &lt;&lt; &quot;):- &quot;;
+                cin &gt;&gt; i &gt;&gt; j;
+                Union(i, j);
+                break;
+            case 2:
+                cout &lt;&lt; endl &lt;&lt; &quot;Enter the element index for finding (1 to &quot; &lt;&lt; n &lt;&lt; &quot;):- &quot;;
+                cin &gt;&gt; k;
+                m = Find(k);
+                cout &lt;&lt; endl &lt;&lt; &quot;The Root node index:- &quot; &lt;&lt; m &lt;&lt; &quot; (Value: &quot; &lt;&lt; a[m] &lt;&lt; &quot;)&quot; &lt;&lt; endl;
+                break;
+            case 3:
+                exit(0);
+            default:
+                cout &lt;&lt; &quot;Invalid choice!&quot; &lt;&lt; endl;
+        }
+    }
+    return 0;
+}</code></pre>
+        </div>
+
+        <div class="it-prac-footer-nav">
+          <a class="hub-pill" href="#prac-1">&larr; Practical 1</a>
+          <a class="hub-pill" href="#top">&uarr; All Practicals</a>
+          <a class="hub-pill" href="#prac-3">Practical 3 &rarr;</a>
+        </div>
+      </section>
+      <!-- Practical 3 -->
+      <section class="it-practical" id="prac-3">
+        <div class="it-prac-header">
+          <div class="it-prac-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.25);">Practical 3 &bull; Divide & Conquer</span>
+            <a class="hub-pill" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="it-prac-title">Practical 3: Write a program to find minimum and maximum from a given array.</h2>
+          <p class="it-prac-note">Fixed missing #include <climits> and added the missing base case (s == e) so the last element and 1-element arrays are properly compared.</p>
+        </div>
+
+        <div class="code-card" id="prog-4">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Divide & Conquer MaxMin &mdash; P03_Min_Max_Array.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-4">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-4">// Practical 3: Find Minimum and Maximum from a Given Array (Divide &amp; Conquer)
+#include &lt;iostream&gt;
+#include &lt;climits&gt;
+using namespace std;
+
+void MaxMin(int* arr, int s, int e, int &amp;maxVal, int &amp;minVal) {
+    if (s == e) {
+        if (arr[s] &gt; maxVal) maxVal = arr[s];
+        if (arr[s] &lt; minVal) minVal = arr[s];
+        return;
+    }
+    if (s &lt; e) {
+        int mid = (s + e) / 2;
+        MaxMin(arr, s, mid, maxVal, minVal);
+        MaxMin(arr, mid + 1, e, maxVal, minVal);
+    }
+}
+
+int main() {
+    int len;
+    cout &lt;&lt; &quot;Enter length of the array :- &quot; &lt;&lt; endl;
+    cin &gt;&gt; len;
+    cout &lt;&lt; &quot;Enter elements in the array :- &quot; &lt;&lt; endl;
+    int *arr = new int[len];
+    for (int i = 0; i &lt; len; i++) {
+        cin &gt;&gt; arr[i];
+    }
+
+    int maxVal = INT_MIN;
+    int minVal = INT_MAX;
+    MaxMin(arr, 0, len - 1, maxVal, minVal);
+
+    cout &lt;&lt; &quot;Maximum element from the array is :- &quot; &lt;&lt; maxVal &lt;&lt; endl;
+    cout &lt;&lt; &quot;Minimum element from the array is :- &quot; &lt;&lt; minVal &lt;&lt; endl;
+
+    delete[] arr;
+    return 0;
+}</code></pre>
+        </div>
+
+        <div class="it-prac-footer-nav">
+          <a class="hub-pill" href="#prac-2">&larr; Practical 2</a>
+          <a class="hub-pill" href="#top">&uarr; All Practicals</a>
+          <a class="hub-pill" href="#prac-4">Practical 4 &rarr;</a>
+        </div>
+      </section>
+      <!-- Practical 4 -->
+      <section class="it-practical" id="prac-4">
+        <div class="it-prac-header">
+          <div class="it-prac-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.25);">Practical 4 &bull; Searching & Timing</span>
+            <a class="hub-pill" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="it-prac-title">Practical 4: Write a program for searching element from given array using binary search for n=1000,2000,3000 find exact time of execution.</h2>
+          <p class="it-prac-note">Fixed capitalized 'Else' syntax error, added missing <ctime>/<cstdlib>/<algorithm> headers, and sorted random arrays so binary search always works.</p>
+        </div>
+
+        <div class="code-card" id="prog-5">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Binary Search with Execution Time &mdash; P04_Binary_Search.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-5">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-5">// Practical 4: Binary Search with Execution Time (n = 1000, 2000, 3000)
+#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
+#include &lt;ctime&gt;
+#include &lt;cstdlib&gt;
+using namespace std;
+
+bool binary_Search(int* arr, int len, int search, int &amp;index) {
+    int s = 0;
+    int e = len - 1;
+    while (s &lt;= e) {
+        int mid = s + (e - s) / 2;
+        if (arr[mid] == search) {
+            index = mid;
+            return true;
+        } else if (arr[mid] &lt; search) {
+            s = mid + 1;
+        } else {
+            e = mid - 1;
+        }
+    }
+    return false;
+}
+
+void takeInput(int* arr, int len) {
+    if (len &lt;= 10) {
+        cout &lt;&lt; &quot;Enter &quot; &lt;&lt; len &lt;&lt; &quot; sorted elements in the array:- &quot; &lt;&lt; endl;
+        for (int i = 0; i &lt; len; i++) {
+            cin &gt;&gt; arr[i];
+        }
+    } else {
+        for (int i = 0; i &lt; len; i++) {
+            arr[i] = rand();
+        }
+        sort(arr, arr + len);
+        cout &lt;&lt; &quot;Generated &amp; sorted &quot; &lt;&lt; len &lt;&lt; &quot; random elements. Sample element at mid: &quot; &lt;&lt; arr[len / 2] &lt;&lt; endl;
+    }
+}
+
+int main() {
+    srand(time(0));
+    int len;
+    cout &lt;&lt; &quot;Enter length of the array (e.g., 1000, 2000, 3000): &quot; &lt;&lt; endl;
+    cin &gt;&gt; len;
+    int *arr = new int[len];
+    takeInput(arr, len);
+
+    clock_t start, end;
+    cout &lt;&lt; &quot;Enter element you want to search in the given array: &quot; &lt;&lt; endl;
+    int search;
+    cin &gt;&gt; search;
+    int index = 0;
+
+    start = clock();
+    bool found = binary_Search(arr, len, search, index);
+    end = clock();
+
+    if (found) {
+        cout &lt;&lt; &quot;Element found: &quot; &lt;&lt; search &lt;&lt; &quot; at index no :- &quot; &lt;&lt; index &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; &quot;Element not found in the given array :- &quot; &lt;&lt; endl;
+    }
+
+    double time_taken = double(end - start) / CLOCKS_PER_SEC;
+    cout &lt;&lt; &quot;The total time taken by the function is :: &quot; &lt;&lt; time_taken &lt;&lt; &quot; sec&quot; &lt;&lt; endl;
+
+    delete[] arr;
+    return 0;
+}</code></pre>
+        </div>
+
+        <div class="it-prac-footer-nav">
+          <a class="hub-pill" href="#prac-3">&larr; Practical 3</a>
+          <a class="hub-pill" href="#top">&uarr; All Practicals</a>
+          <a class="hub-pill" href="#prac-5">Practical 5 &rarr;</a>
+        </div>
+      </section>
+      <!-- Practical 5 -->
+      <section class="it-practical" id="prac-5">
+        <div class="it-prac-header">
+          <div class="it-prac-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.25);">Practical 5 &bull; Sorting & Timing</span>
+            <a class="hub-pill" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="it-prac-title">Practical 5: Write a program for sorting given array in ascending/descending order with n=1000,2000,3000 find exact time of execution using a) Heap sort b) Merge sort.</h2>
+          <p class="it-prac-note">Fixed capitalized 'Else' syntax error, out-of-bounds short-circuit check in Adjust, 1-based array size, memory leaks in Merge Sort, and accurate algorithm timing.</p>
+        </div>
+
+        <div class="code-card" id="prog-6">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">5(A) Program for Heap Sort &mdash; P05A_Heap_Sort.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-6">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-6">// Practical 5(A): Heap Sort with Execution Time (n = 1000, 2000, 3000)
+#include &lt;iostream&gt;
+#include &lt;cmath&gt;
+#include &lt;ctime&gt;
+#include &lt;cstdlib&gt;
+#include &lt;utility&gt;
+using namespace std;
+
+void Adjust(int* arr, int i, int n) {
+    int largeChild = 0;
+    int parent = i;
+    bool done = false;
+    while (parent * 2 &lt;= n &amp;&amp; !done) {
+        if (parent * 2 + 1 &lt;= n &amp;&amp; arr[parent * 2] &lt; arr[parent * 2 + 1]) {
+            largeChild = parent * 2 + 1;
+        } else {
+            largeChild = parent * 2;
+        }
+        if (arr[parent] &lt; arr[largeChild]) {
+            swap(arr[parent], arr[largeChild]);
+            parent = largeChild;
+        } else {
+            done = true;
+        }
+    }
+}
+
+void Heapify(int* arr, int n) {
+    for (int i = n / 2; i &gt; 0; i--) {
+        Adjust(arr, i, n);
+    }
+}
+
+void HeapSort(int* arr, int n) {
+    for (int i = n; i &gt; 1; i--) {
+        swap(arr[1], arr[i]);
+        Adjust(arr, 1, i - 1);
+    }
+}
+
+void print(int* arr, int len) {
+    cout &lt;&lt; &quot;Printing the elements:- &quot; &lt;&lt; endl;
+    for (int i = 1; i &lt;= len; i++) {
+        cout &lt;&lt; arr[i] &lt;&lt; &quot; &quot;;
+    }
+    cout &lt;&lt; endl;
+}
+
+void takeInput(int* arr, int len) {
+    if (len &lt;= 10) {
+        cout &lt;&lt; &quot;Enter &quot; &lt;&lt; len &lt;&lt; &quot; elements to insert in the array:- &quot; &lt;&lt; endl;
+        for (int i = 1; i &lt;= len; i++) {
+            cin &gt;&gt; arr[i];
+        }
+    } else {
+        for (int i = 1; i &lt;= len; i++) {
+            arr[i] = rand();
+        }
+    }
+}
+
+int main() {
+    srand(time(0));
+    clock_t start, end;
+    int len;
+    cout &lt;&lt; &quot;Enter length of the array (e.g., 1000, 2000, 3000): &quot; &lt;&lt; endl;
+    cin &gt;&gt; len;
+    int *arr = new int[len + 1];
+
+    takeInput(arr, len);
+
+    start = clock();
+    Heapify(arr, len);
+    HeapSort(arr, len);
+    end = clock();
+
+    if (len &lt;= 50) {
+        print(arr, len);
+    }
+    double time_taken = double(end - start) / CLOCKS_PER_SEC;
+    cout &lt;&lt; &quot;Time required for Heap Sort to execute is:- &quot; &lt;&lt; time_taken &lt;&lt; &quot; sec&quot; &lt;&lt; endl;
+
+    delete[] arr;
+    return 0;
+}</code></pre>
+        </div>
+        <div class="code-card" id="prog-7">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">5(B) Program for Merge Sort &mdash; P05B_Merge_Sort.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-7">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-7">// Practical 5(B): Merge Sort with Execution Time (n = 1000, 2000, 3000)
+#include &lt;iostream&gt;
+#include &lt;ctime&gt;
+#include &lt;cstdlib&gt;
+using namespace std;
+
+void merge(int *array, int s, int e) {
+    int mid = s + (e - s) / 2;
+    int len1 = (mid - s) + 1;
+    int len2 = (e - mid);
+
+    int *First = new int[len1];
+    int *Second = new int[len2];
+
+    int k = s;
+    for (int i = 0; i &lt; len1; i++) {
+        First[i] = array[k++];
+    }
+    for (int i = 0; i &lt; len2; i++) {
+        Second[i] = array[k++];
+    }
+
+    int i = 0, j = 0;
+    k = s;
+    while (i &lt; len1 &amp;&amp; j &lt; len2) {
+        if (First[i] &lt; Second[j]) {
+            array[k++] = First[i++];
+        } else {
+            array[k++] = Second[j++];
+        }
+    }
+    while (i &lt; len1) {
+        array[k++] = First[i++];
+    }
+    while (j &lt; len2) {
+        array[k++] = Second[j++];
+    }
+
+    delete[] First;
+    delete[] Second;
+}
+
+void mergeSort(int *arr, int s, int e) {
+    if (s &lt; e) {
+        int mid = s + (e - s) / 2;
+        mergeSort(arr, s, mid);
+        mergeSort(arr, mid + 1, e);
+        merge(arr, s, e);
+    }
+}
+
+void takeInput(int *arr, int len) {
+    if (len &lt; 11) {
+        cout &lt;&lt; &quot;Enter &quot; &lt;&lt; len &lt;&lt; &quot; elements in array:- &quot; &lt;&lt; endl;
+        for (int i = 0; i &lt; len; i++) {
+            cin &gt;&gt; arr[i];
+        }
+    } else {
+        for (int i = 0; i &lt; len; i++) {
+            arr[i] = rand();
+        }
+    }
+}
+
+void print(int *arr, int len) {
+    cout &lt;&lt; &quot;Printing the elements:- &quot; &lt;&lt; endl;
+    for (int i = 0; i &lt; len; i++) {
+        cout &lt;&lt; arr[i] &lt;&lt; &quot; &quot;;
+    }
+    cout &lt;&lt; endl;
+}
+
+int main() {
+    srand(time(0));
+    int len;
+    cout &lt;&lt; &quot;Enter the length of array (e.g., 1000, 2000, 3000): &quot; &lt;&lt; endl;
+    cin &gt;&gt; len;
+    int *arr = new int[len];
+
+    takeInput(arr, len);
+
+    clock_t start = clock();
+    mergeSort(arr, 0, len - 1);
+    clock_t end = clock();
+
+    if (len &lt;= 50) {
+        print(arr, len);
+    }
+    double time_taken = double(end - start) / CLOCKS_PER_SEC;
+    cout &lt;&lt; &quot;Time taken by Merge Sort is: &quot; &lt;&lt; time_taken &lt;&lt; &quot; sec&quot; &lt;&lt; endl;
+
+    delete[] arr;
+    return 0;
+}</code></pre>
+        </div>
+
+        <div class="it-prac-footer-nav">
+          <a class="hub-pill" href="#prac-4">&larr; Practical 4</a>
+          <a class="hub-pill" href="#top">&uarr; All Practicals</a>
+          <a class="hub-pill" href="#prac-6">Practical 6 &rarr;</a>
+        </div>
+      </section>
+      <!-- Practical 6 -->
+      <section class="it-practical" id="prac-6">
+        <div class="it-prac-header">
+          <div class="it-prac-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.25);">Practical 6 &bull; Greedy Method</span>
+            <a class="hub-pill" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="it-prac-title">Practical 6: Write a program to find solution of Knapsack instance.</h2>
+          <p class="it-prac-note">Sorts items by profit/weight ratio in descending order and greedily fills capacity (Fractional Knapsack). Added <utility> and memory cleanup.</p>
+        </div>
+
+        <div class="code-card" id="prog-8">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Greedy (Fractional) Knapsack &mdash; P06_Greedy_Knapsack.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-8">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-8">// Practical 6: Greedy (Fractional) Knapsack Problem
+#include &lt;iostream&gt;
+#include &lt;utility&gt;
+using namespace std;
+
+int main() {
+    int cap, n;
+    cout &lt;&lt; &quot;Enter capacity&quot; &lt;&lt; endl;
+    cin &gt;&gt; cap;
+    cout &lt;&lt; &quot;Enter no of weights and profits&quot; &lt;&lt; endl;
+    cin &gt;&gt; n;
+
+    int *profit = new int[n];
+    int *weight = new int[n];
+
+    // Taking input
+    cout &lt;&lt; &quot;Enter profit then weight:- &quot; &lt;&lt; endl;
+    for (int i = 0; i &lt; n; i++) {
+        cin &gt;&gt; profit[i] &gt;&gt; weight[i];
+    }
+
+    // Selection sort to order items by profit/weight ratio descending
+    for (int i = 0; i &lt; n; i++) {
+        int maxIndex = i;
+        for (int j = i + 1; j &lt; n; j++) {
+            if (float(profit[maxIndex]) / float(weight[maxIndex]) &lt; float(profit[j]) / float(weight[j])) {
+                maxIndex = j;
+            }
+        }
+        swap(profit[maxIndex], profit[i]);
+        swap(weight[maxIndex], weight[i]);
+    }
+
+    // Greedy Knapsack
+    float ans = 0;
+    for (int i = 0; i &lt; n; i++) {
+        if (weight[i] &gt; cap) {
+            ans += (float(cap) / float(weight[i])) * profit[i];
+            break;
+        }
+        ans += profit[i];
+        cap = cap - weight[i];
+    }
+
+    cout &lt;&lt; &quot;The answer for the knapsack problem is :- &quot; &lt;&lt; ans &lt;&lt; endl;
+
+    delete[] profit;
+    delete[] weight;
+    return 0;
+}</code></pre>
+        </div>
+
+        <div class="it-prac-footer-nav">
+          <a class="hub-pill" href="#prac-5">&larr; Practical 5</a>
+          <a class="hub-pill" href="#top">&uarr; All Practicals</a>
+          <a class="hub-pill" href="#prac-7">Practical 7 &rarr;</a>
+        </div>
+      </section>
+      <!-- Practical 7 -->
+      <section class="it-practical" id="prac-7">
+        <div class="it-prac-header">
+          <div class="it-prac-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.25);">Practical 7 &bull; Greedy MST</span>
+            <a class="hub-pill" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="it-prac-title">Practical 7: Write a program to find Minimum-Cost Spanning Trees (Prim's & Kruskal's Algorithm).</h2>
+          <p class="it-prac-note">Added missing #include <climits> for INT_MAX and disconnected-graph break guards in both Prim's (5x5 matrix) and Kruskal's (4x4 matrix).</p>
+        </div>
+
+        <div class="code-card" id="prog-9">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">7(A) Program for Prim's Algorithm &mdash; P07A_Prims_MST.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-9">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-9">// Practical 7(A): Minimum-Cost Spanning Tree using Prim&#x27;s Algorithm
+#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;climits&gt;
+using namespace std;
+
+#define V 5
+
+void primMST(int cost[V][V]) {
+    vector&lt;bool&gt; inMST(V, false);
+    inMST[0] = true;
+    int edge_count = 0, mincost = 0;
+
+    while (edge_count &lt; V - 1) {
+        int min = INT_MAX, a = -1, b = -1;
+        for (int i = 0; i &lt; V; i++) {
+            for (int j = 0; j &lt; V; j++) {
+                if (cost[i][j] &lt; min) {
+                    if (inMST[i] == true &amp;&amp; inMST[j] == false) {
+                        min = cost[i][j];
+                        a = i;
+                        b = j;
+                    }
+                }
+            }
+        }
+        if (a != -1 &amp;&amp; b != -1) {
+            cout &lt;&lt; &quot;Edge :&quot; &lt;&lt; edge_count++ &lt;&lt; &quot; (&quot; &lt;&lt; a &lt;&lt; &quot; , &quot; &lt;&lt; b &lt;&lt; &quot;)&quot;
+                 &lt;&lt; &quot; cost: &quot; &lt;&lt; min &lt;&lt; endl;
+            mincost = mincost + min;
+            inMST[b] = inMST[a] = true;
+        } else {
+            cout &lt;&lt; &quot;Graph is disconnected!&quot; &lt;&lt; endl;
+            break;
+        }
+    }
+    cout &lt;&lt; endl &lt;&lt; &quot;Minimum cost = &quot; &lt;&lt; mincost &lt;&lt; endl;
+}
+
+int main() {
+    int cost[V][V] = {};
+    cout &lt;&lt; &quot;Enter the &quot; &lt;&lt; V &lt;&lt; &quot;x&quot; &lt;&lt; V &lt;&lt; &quot; adjacency matrix input (0 for no edge):&quot; &lt;&lt; endl;
+    for (int i = 0; i &lt; V; i++) {
+        for (int j = 0; j &lt; V; j++) {
+            cin &gt;&gt; cost[i][j];
+            if (cost[i][j] == 0) {
+                cost[i][j] = INT_MAX;
+            }
+        }
+    }
+    cout &lt;&lt; endl;
+    primMST(cost);
+    return 0;
+}</code></pre>
+        </div>
+        <div class="code-card" id="prog-10">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">7(B) Program for Kruskal's Algorithm &mdash; P07B_Kruskals_MST.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-10">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-10">// Practical 7(B): Minimum-Cost Spanning Tree using Kruskal&#x27;s Algorithm
+#include &lt;iostream&gt;
+#include &lt;climits&gt;
+using namespace std;
+
+#define V 4
+int parent[V];
+
+int find(int i) {
+    while (parent[i] != i)
+        i = parent[i];
+    return i;
+}
+
+void union1(int i, int j) {
+    int a = find(i);
+    int b = find(j);
+    parent[a] = b;
+}
+
+void kruskalMST(int cost[V][V]) {
+    int mincost = 0;
+    for (int i = 0; i &lt; V; i++)
+        parent[i] = i;
+
+    int edge_count = 0;
+    while (edge_count &lt; V - 1) {
+        int min = INT_MAX, a = -1, b = -1;
+        for (int i = 0; i &lt; V; i++) {
+            for (int j = 0; j &lt; V; j++) {
+                if (find(i) != find(j) &amp;&amp; cost[i][j] &lt; min) {
+                    min = cost[i][j];
+                    a = i;
+                    b = j;
+                }
+            }
+        }
+        if (a != -1 &amp;&amp; b != -1) {
+            union1(a, b);
+            cout &lt;&lt; &quot;Edge : &quot; &lt;&lt; edge_count++
+                 &lt;&lt; &quot; (&quot; &lt;&lt; a &lt;&lt; &quot; , &quot; &lt;&lt; b &lt;&lt; &quot;)&quot;
+                 &lt;&lt; &quot; cost: &quot; &lt;&lt; min &lt;&lt; endl;
+            mincost += min;
+        } else {
+            cout &lt;&lt; &quot;Graph is disconnected!&quot; &lt;&lt; endl;
+            break;
+        }
+    }
+    cout &lt;&lt; &quot;Minimum cost = &quot; &lt;&lt; mincost &lt;&lt; endl;
+}
+
+int main() {
+    int cost[V][V] = {};
+    cout &lt;&lt; &quot;Enter the &quot; &lt;&lt; V &lt;&lt; &quot;x&quot; &lt;&lt; V &lt;&lt; &quot; adjacency matrix (0 for no edge):&quot; &lt;&lt; endl;
+    /* Sample Input:
+       0 2 0 0
+       2 0 6 2
+       0 6 0 2
+       0 2 2 0
+    */
+    for (int i = 0; i &lt; V; i++) {
+        for (int j = 0; j &lt; V; j++) {
+            cin &gt;&gt; cost[i][j];
+            if (cost[i][j] == 0) {
+                cost[i][j] = INT_MAX;
+            }
+        }
+    }
+    kruskalMST(cost);
+    return 0;
+}</code></pre>
+        </div>
+
+        <div class="it-prac-footer-nav">
+          <a class="hub-pill" href="#prac-6">&larr; Practical 6</a>
+          <a class="hub-pill" href="#top">&uarr; All Practicals</a>
+          <a class="hub-pill" href="#prac-8">Practical 8 &rarr;</a>
+        </div>
+      </section>
+      <!-- Practical 8 -->
+      <section class="it-practical" id="prac-8">
+        <div class="it-prac-header">
+          <div class="it-prac-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.25);">Practical 8 &bull; Dynamic Programming</span>
+            <a class="hub-pill" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="it-prac-title">Practical 8: Write a program to find shortest path using all pair path.</h2>
+          <p class="it-prac-note">All-Pairs Shortest Path (Floyd-Warshall on 4x4 matrix, enter -1 for infinity). Added missing #include <algorithm> for min().</p>
+        </div>
+
+        <div class="code-card" id="prog-11">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Floyd-Warshall All-Pairs Shortest Path &mdash; P08_Floyd_Warshall.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-11">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-11">// Practical 8: All-Pairs Shortest Path using Floyd-Warshall Algorithm
+#include &lt;iostream&gt;
+#include &lt;algorithm&gt;
+#define V 4
+using namespace std;
+
+void floydWarshal(int costMat[V][V]) {
+    int cost[V][V];
+    for (int i = 0; i &lt; V; i++) {
+        for (int j = 0; j &lt; V; j++) {
+            cost[i][j] = costMat[i][j];
+        }
+    }
+
+    // Floyd-Warshall algorithm
+    for (int k = 0; k &lt; V; k++) {
+        for (int i = 0; i &lt; V; i++) {
+            for (int j = 0; j &lt; V; j++) {
+                if (cost[i][k] != 999 &amp;&amp; cost[k][j] != 999) {
+                    cost[i][j] = min(cost[i][j], cost[i][k] + cost[k][j]);
+                }
+            }
+        }
+    }
+
+    cout &lt;&lt; &quot;The shortest path matrix:&quot; &lt;&lt; endl;
+    for (int i = 0; i &lt; V; i++) {
+        for (int j = 0; j &lt; V; j++) {
+            cout &lt;&lt; cost[i][j] &lt;&lt; &quot; &quot;;
+        }
+        cout &lt;&lt; endl;
+    }
+}
+
+int main() {
+    int costMat[V][V];
+    cout &lt;&lt; &quot;Enter &quot; &lt;&lt; V &lt;&lt; &quot;x&quot; &lt;&lt; V &lt;&lt; &quot; cost matrix (-1 for infinity):&quot; &lt;&lt; endl;
+    for (int i = 0; i &lt; V; i++) {
+        for (int j = 0; j &lt; V; j++) {
+            cin &gt;&gt; costMat[i][j];
+            if (costMat[i][j] == -1) {
+                costMat[i][j] = 999;
+            }
+        }
+    }
+    floydWarshal(costMat);
+    return 0;
+}</code></pre>
+        </div>
+
+        <div class="it-prac-footer-nav">
+          <a class="hub-pill" href="#prac-7">&larr; Practical 7</a>
+          <a class="hub-pill" href="#top">&uarr; All Practicals</a>
+          <a class="hub-pill" href="#prac-9">Practical 9 &rarr;</a>
+        </div>
+      </section>
+      <!-- Practical 9 -->
+      <section class="it-practical" id="prac-9">
+        <div class="it-prac-header">
+          <div class="it-prac-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.25);">Practical 9 &bull; Dynamic Programming</span>
+            <a class="hub-pill" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="it-prac-title">Practical 9: Write a program to find longest common subsequence.</h2>
+          <p class="it-prac-note">Computes DP table and length of Longest Common Subsequence. Added missing <string>/<algorithm> headers and fixed spelling typos (LCM -> LCS).</p>
+        </div>
+
+        <div class="code-card" id="prog-12">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">Longest Common Subsequence (LCS) &mdash; P09_LCS.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-12">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-12">// Practical 9: Longest Common Subsequence (LCS)
+#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;string&gt;
+#include &lt;algorithm&gt;
+using namespace std;
+
+void solve(string a, string b) {
+    int m = a.length();
+    int n = b.length();
+    vector&lt;vector&lt;int&gt;&gt; arr(m + 1, vector&lt;int&gt;(n + 1, 0));
+
+    for (int i = 0; i &lt;= m; i++) {
+        for (int j = 0; j &lt;= n; j++) {
+            if (i == 0 || j == 0)
+                arr[i][j] = 0;
+            else if (a[i - 1] == b[j - 1])
+                arr[i][j] = arr[i - 1][j - 1] + 1;
+            else
+                arr[i][j] = max(arr[i - 1][j], arr[i][j - 1]);
+        }
+    }
+
+    cout &lt;&lt; endl &lt;&lt; &quot;Printing the LCS matrix :- &quot; &lt;&lt; endl;
+    for (int i = 0; i &lt;= m; i++) {
+        for (int j = 0; j &lt;= n; j++) {
+            cout &lt;&lt; arr[i][j] &lt;&lt; &quot; &quot;;
+        }
+        cout &lt;&lt; endl;
+    }
+    cout &lt;&lt; &quot;Longest common subsequence length is :- &quot; &lt;&lt; arr[m][n] &lt;&lt; endl;
+}
+
+int main() {
+    string a, b;
+    cout &lt;&lt; &quot;Enter string first:- &quot; &lt;&lt; endl;
+    cin &gt;&gt; a;
+    cout &lt;&lt; &quot;Enter string second:- &quot; &lt;&lt; endl;
+    cin &gt;&gt; b;
+    solve(a, b);
+    return 0;
+}</code></pre>
+        </div>
+
+        <div class="it-prac-footer-nav">
+          <a class="hub-pill" href="#prac-8">&larr; Practical 8</a>
+          <a class="hub-pill" href="#top">&uarr; All Practicals</a>
+          <a class="hub-pill" href="#prac-10">Practical 10 &rarr;</a>
+        </div>
+      </section>
+      <!-- Practical 10 -->
+      <section class="it-practical" id="prac-10">
+        <div class="it-prac-header">
+          <div class="it-prac-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.25);">Practical 10 &bull; Graph Search</span>
+            <a class="hub-pill" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="it-prac-title">Practical 10: Write a program to implement breadth first and depth first search.</h2>
+          <p class="it-prac-note">Explores vertices reachable from a user-specified source node using Queue (BFS) and Stack (DFS) on an adjacency matrix.</p>
+        </div>
+
+        <div class="code-card" id="prog-13">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">10(A) Program for BFS &mdash; P10A_BFS_Search.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-13">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-13">// Practical 10(A): Breadth First Search (BFS)
+#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;queue&gt;
+using namespace std;
+
+void addEdge(int x, int y, vector&lt;vector&lt;int&gt;&gt; &amp;adj) {
+    adj[x][y] = 1;
+    adj[y][x] = 1;
+}
+
+void bfs(int start, vector&lt;bool&gt; &amp;visited, vector&lt;vector&lt;int&gt;&gt; &amp;adj) {
+    queue&lt;int&gt; q;
+    q.push(start);
+    visited[start] = true;
+    int vis;
+    while (!q.empty()) {
+        vis = q.front();
+        cout &lt;&lt; vis &lt;&lt; &quot; &quot;;
+        q.pop();
+        for (size_t i = 0; i &lt; adj[vis].size(); i++) {
+            if (adj[vis][i] == 1 &amp;&amp; !visited[i]) {
+                q.push(i);
+                visited[i] = true;
+            }
+        }
+    }
+    cout &lt;&lt; endl;
+}
+
+int main() {
+    int v;
+    cout &lt;&lt; &quot;Enter no of vertices : &quot; &lt;&lt; endl;
+    cin &gt;&gt; v;
+    vector&lt;vector&lt;int&gt;&gt; adj(v, vector&lt;int&gt;(v, 0));
+
+    int e;
+    cout &lt;&lt; &quot;Enter no of edges in the graph: &quot; &lt;&lt; endl;
+    cin &gt;&gt; e;
+    int a, b;
+    for (int i = 0; i &lt; e; i++) {
+        cin &gt;&gt; a &gt;&gt; b;
+        addEdge(a, b, adj);
+    }
+
+    cout &lt;&lt; &quot;Printing adj matrix: &quot; &lt;&lt; endl;
+    for (size_t i = 0; i &lt; adj.size(); i++) {
+        for (size_t j = 0; j &lt; adj[i].size(); j++) {
+            cout &lt;&lt; adj[i][j] &lt;&lt; &quot; &quot;;
+        }
+        cout &lt;&lt; endl;
+    }
+
+    vector&lt;bool&gt; visited(adj.size(), false);
+    int source;
+    cout &lt;&lt; &quot;Enter the source node:- &quot; &lt;&lt; endl;
+    cin &gt;&gt; source;
+    if (source &gt;= 0 &amp;&amp; source &lt; v) {
+        bfs(source, visited, adj);
+    } else {
+        cout &lt;&lt; &quot;Invalid source node!&quot; &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre>
+        </div>
+        <div class="code-card" id="prog-14">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">10(B) Program for DFS &mdash; P10B_DFS_Search.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-14">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-14">// Practical 10(B): Depth First Search (DFS)
+#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;stack&gt;
+using namespace std;
+
+void DFS(vector&lt;vector&lt;int&gt;&gt; &amp;arr, int s) {
+    stack&lt;int&gt; q;
+    vector&lt;bool&gt; vis(arr.size(), false);
+    q.push(s);
+    vis[s] = true;
+    int i;
+    while (!q.empty()) {
+        i = q.top();
+        cout &lt;&lt; q.top() &lt;&lt; &quot; &quot;;
+        q.pop();
+        for (size_t j = 0; j &lt; arr.size(); j++) {
+            if (arr[i][j] == 1 &amp;&amp; !vis[j]) {
+                q.push(j);
+                vis[j] = true;
+            }
+        }
+    }
+    cout &lt;&lt; endl;
+}
+
+int main() {
+    int v;
+    cout &lt;&lt; &quot;Enter no of vertices&quot; &lt;&lt; endl;
+    cin &gt;&gt; v;
+    vector&lt;vector&lt;int&gt;&gt; arr(v, vector&lt;int&gt;(v, 0));
+
+    int edge;
+    cout &lt;&lt; &quot;Enter no of edges you want to insert&quot; &lt;&lt; endl;
+    cin &gt;&gt; edge;
+    for (int i = 0; i &lt; edge; i++) {
+        int a, b;
+        cin &gt;&gt; a &gt;&gt; b;
+        arr[a][b] = 1;
+        arr[b][a] = 1;
+    }
+
+    int source;
+    cout &lt;&lt; &quot;Enter source Node:- &quot; &lt;&lt; endl;
+    cin &gt;&gt; source;
+    if (source &gt;= 0 &amp;&amp; source &lt; v) {
+        DFS(arr, source);
+    } else {
+        cout &lt;&lt; &quot;Invalid source node!&quot; &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre>
+        </div>
+
+        <div class="it-prac-footer-nav">
+          <a class="hub-pill" href="#prac-9">&larr; Practical 9</a>
+          <a class="hub-pill" href="#top">&uarr; All Practicals</a>
+          <a class="hub-pill" href="#prac-11">Practical 11 &rarr;</a>
+        </div>
+      </section>
+      <!-- Practical 11 -->
+      <section class="it-practical" id="prac-11">
+        <div class="it-prac-header">
+          <div class="it-prac-meta">
+            <span class="badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.12); color: #34d399; border-color: rgba(16, 185, 129, 0.25);">Practical 11 &bull; Graph Traversal</span>
+            <a class="hub-pill" href="#top">&uarr; Top</a>
+          </div>
+          <h2 class="it-prac-title">Practical 11: Write a program to implement breadth first and depth first traversal.</h2>
+          <p class="it-prac-note">Traverses all connected components in the graph using BFT (11A) and DFT (11B). Sample disconnected edges from manual: v=10, edges=9: (0,4),(1,2),(1,3),(1,4),(2,3),(6,7),(6,8),(6,9),(7,8).</p>
+        </div>
+
+        <div class="code-card" id="prog-15">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">11(A) Program for BFT &mdash; P11A_BFT_Traversal.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-15">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-15">// Practical 11(A): Breadth First Traversal (BFT - All Components)
+#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;queue&gt;
+using namespace std;
+
+void addEdge(int x, int y, vector&lt;vector&lt;int&gt;&gt; &amp;adj) {
+    adj[x][y] = 1;
+    adj[y][x] = 1;
+}
+
+void bfs(int start, vector&lt;bool&gt; &amp;visited, vector&lt;vector&lt;int&gt;&gt; &amp;adj) {
+    queue&lt;int&gt; q;
+    q.push(start);
+    visited[start] = true;
+    int vis;
+    while (!q.empty()) {
+        vis = q.front();
+        cout &lt;&lt; vis &lt;&lt; &quot; &quot;;
+        q.pop();
+        for (size_t i = 0; i &lt; adj[vis].size(); i++) {
+            if (adj[vis][i] == 1 &amp;&amp; !visited[i]) {
+                q.push(i);
+                visited[i] = true;
+            }
+        }
+    }
+}
+
+int main() {
+    int v;
+    cout &lt;&lt; &quot;Enter no of vertices : &quot; &lt;&lt; endl;
+    cin &gt;&gt; v;
+    vector&lt;vector&lt;int&gt;&gt; adj(v, vector&lt;int&gt;(v, 0));
+
+    int e;
+    cout &lt;&lt; &quot;Enter no of edges in the graph: &quot; &lt;&lt; endl;
+    cin &gt;&gt; e;
+    for (int i = 0; i &lt; e; i++) {
+        int a, b;
+        cin &gt;&gt; a &gt;&gt; b;
+        addEdge(a, b, adj);
+    }
+
+    cout &lt;&lt; &quot;Printing adj matrix: &quot; &lt;&lt; endl;
+    for (size_t i = 0; i &lt; adj.size(); i++) {
+        for (size_t j = 0; j &lt; adj[i].size(); j++) {
+            cout &lt;&lt; adj[i][j] &lt;&lt; &quot; &quot;;
+        }
+        cout &lt;&lt; endl;
+    }
+
+    cout &lt;&lt; &quot;BFT Traversal: &quot;;
+    vector&lt;bool&gt; visited(adj.size(), false);
+    for (size_t i = 0; i &lt; adj.size(); i++) {
+        if (!visited[i]) {
+            bfs(i, visited, adj);
+        }
+    }
+    cout &lt;&lt; endl;
+    return 0;
+}</code></pre>
+        </div>
+        <div class="code-card" id="prog-16">
+          <div class="code-header">
+            <div class="window-controls">
+              <div class="dot dot-red"></div>
+              <div class="dot dot-yellow"></div>
+              <div class="dot dot-green"></div>
+            </div>
+            <div class="program-title">11(B) Program for DFT &mdash; P11B_DFT_Traversal.cpp</div>
+            <button class="copy-btn" data-copy-target="code-it-16">
+              <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+              Copy
+            </button>
+          </div>
+          <pre><code id="code-it-16">// Practical 11(B): Depth First Traversal (DFT - All Components)
+#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;stack&gt;
+using namespace std;
+
+void DFS(vector&lt;vector&lt;int&gt;&gt; &amp;arr, int s, vector&lt;bool&gt; &amp;vis) {
+    stack&lt;int&gt; q;
+    q.push(s);
+    vis[s] = true;
+    int i;
+    while (!q.empty()) {
+        i = q.top();
+        cout &lt;&lt; q.top() &lt;&lt; &quot; &quot;;
+        q.pop();
+        for (size_t j = 0; j &lt; arr.size(); j++) {
+            if (arr[i][j] == 1 &amp;&amp; !vis[j]) {
+                q.push(j);
+                vis[j] = true;
+            }
+        }
+    }
+}
+
+int main() {
+    int v;
+    cout &lt;&lt; &quot;Enter no of vertices&quot; &lt;&lt; endl;
+    cin &gt;&gt; v;
+    vector&lt;vector&lt;int&gt;&gt; arr(v, vector&lt;int&gt;(v, 0));
+
+    int edge;
+    cout &lt;&lt; &quot;Enter no of edges you want to insert&quot; &lt;&lt; endl;
+    cin &gt;&gt; edge;
+    /* Sample disconnected graph input (v = 10, edge = 9):
+       0 4 | 1 2 | 1 3 | 1 4 | 2 3 | 6 7 | 6 8 | 6 9 | 7 8
+    */
+    for (int i = 0; i &lt; edge; i++) {
+        int a, b;
+        cin &gt;&gt; a &gt;&gt; b;
+        arr[a][b] = 1;
+        arr[b][a] = 1;
+    }
+
+    cout &lt;&lt; &quot;DFT Traversal: &quot;;
+    vector&lt;bool&gt; vis(arr.size(), false);
+    for (size_t i = 0; i &lt; arr.size(); i++) {
+        if (!vis[i]) {
+            DFS(arr, i, vis);
+        }
+    }
+    cout &lt;&lt; endl;
+    return 0;
+}</code></pre>
+        </div>
+
+        <div class="it-prac-footer-nav">
+          <a class="hub-pill" href="#prac-10">&larr; Practical 10</a>
+          <a class="hub-pill" href="#top">&uarr; All Practicals</a>
+          <span></span>
+        </div>
+      </section>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="footer-logo">MSCPRACTICAL</span>
+      <div class="footer-groups">
+        <div class="footer-group-row">
+          <span class="footer-group-label">M.Sc. 2nd Year</span>
+          <a href="../cn-practical/index.html">Network Programming (NP)</a>
+          <a href="../dip-practical/index.html">Digital Image Processing (DIP)</a>
+          <a href="../msc-it-practical/index.html">MSc 2nd Year IT (DAA)</a>
+        </div>
+        <div class="footer-group-row">
+          <span class="footer-group-label">M.Sc. 1st Year</span>
+          <a href="../ai-practical/index.html">Artificial Intelligence</a>
+          <a href="../cct-practical/index.html">Cloud Technologies</a>
+          <a href="../DWDM/index.html">Data Mining</a>
+          <a href="../angular-practical/index.html">Angular</a>
+          <a href="../web-analytics/index.html">Web Analytics</a>
+        </div>
+      </div>
+      <p>&copy; 2026 Developed by <strong style="color: var(--text-bright);">Kunal Patil</strong>. Built for Academic Excellence.</p>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+
+</html>

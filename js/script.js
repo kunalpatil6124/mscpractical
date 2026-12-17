@@ -188,8 +188,7 @@ function initYearFilter() {
     });
   });
 
-  // Ensure clicking #msc-year-1 or #msc-year-2 nav anchors shows all sections
-  document.querySelectorAll('a[href="#msc-year-1"], a[href="#msc-year-2"]').forEach(link => {
+  document.querySelectorAll('a[href="#msc-year-1"], a[href="#msc-year-2"], a[href="#msc-year-2-it"]').forEach(link => {
     link.addEventListener('click', () => {
       applyFilter('all');
     });
@@ -257,7 +256,7 @@ function buildRunGuideData(title, codeText) {
 
     const jupyterHtml = makeStepsHTML([
       `Launch <strong>Jupyter Notebook</strong> (<code>jupyter notebook</code>) and create a new <strong>Python 3</strong> notebook (<code>.ipynb</code>).`,
-      `In the first cell, install packages if not already installed and press <code>Shift + Enter</code>:${makeCmdBox(`!${pipCmd}`)}`,
+      `In the first cell, install packages into the active Jupyter kernel if not already installed and press <code>Shift + Enter</code>:${makeCmdBox(`%pip install ${deps.join(' ')}`)}`,
       `${usesImshow ? 'Paste the program into the next cell' : 'Add <code>%matplotlib inline</code> on line 1 so charts render directly inside the notebook, then paste the program'} and verify <code>${escapeHTML(rawPath)}</code> points to your image.`,
       `Press <code>Shift + Enter</code> to run the cell.${usesImshow ? '' : ' All output plots appear directly below the cell.'}`
     ]) + (usesImshow ? `<div class="run-tip"><strong>Jupyter OpenCV Tip:</strong> ${jupyterExtra}</div>` : `<div class="run-tip"><strong>Inline Plots:</strong> Adding <code>%matplotlib inline</code> at the top of the cell displays all Matplotlib subplots directly inside your notebook.</div>`);
@@ -314,7 +313,30 @@ function buildRunGuideData(title, codeText) {
     };
   }
 
-  // 3. Java / Spring Boot (CCT)
+  // 3. C++ (MSc 2nd Year IT - Design & Analysis of Algorithms)
+  if (codeText.includes('#include') || pathLower.includes('msc-it-practical')) {
+    const fileMatch = title.match(/(P\d+[A-Z]?_[\w]+\.cpp)/i);
+    const cppFile = fileMatch ? fileMatch[1] : 'program.cpp';
+    const exeBase = cppFile.replace(/\.cpp$/i, '');
+    const usesCin = codeText.includes('cin >>');
+
+    const vscodeHtml = makeStepsHTML([
+      `Install the <strong>C/C++</strong> extension in VS Code and make sure a C++ compiler (<code>g++</code> via MinGW-w64 on Windows, or GCC/Clang on Linux/macOS) is on your PATH.`,
+      `Create a new file named <code>${escapeHTML(cppFile)}</code>, click <strong>Copy</strong> on the code card, and paste the C++ code.`,
+      `Open the VS Code Terminal (<code>Ctrl + \`</code>) and compile &amp; run:${makeCmdBox(`g++ ${cppFile} -o ${exeBase} && ./${exeBase}`)}`,
+      `${usesCin ? 'Enter your inputs directly in the VS Code <strong>Terminal</strong> when prompted.' : 'View the printed output directly in the VS Code Terminal.'}`
+    ]) + `<div class="run-tip"><strong>Windows CMD Tip:</strong> If using Command Prompt instead of PowerShell/Git Bash, run <code>g++ ${escapeHTML(cppFile)} -o ${escapeHTML(exeBase)}.exe &amp;&amp; ${escapeHTML(exeBase)}.exe</code>.</div>`;
+
+    const jupyterHtml = makeStepsHTML([
+      `Standard Jupyter runs Python by default. To run C++ cells directly inside Jupyter, install the <strong>xeus-cling</strong> C++ kernel (via Conda: <code>conda install -c conda-forge xeus-cling</code>) and choose a <strong>C++17</strong> notebook.`,
+      `Alternatively (without installing a C++ kernel), open <strong>Jupyter Terminal</strong> (<code>New → Terminal</code>), save the code as <code>${escapeHTML(cppFile)}</code>, and compile &amp; run:${makeCmdBox(`g++ ${cppFile} -o ${exeBase} && ./${exeBase}`)}`,
+      `On Linux/macOS/WSL Jupyter notebooks, you can also compile &amp; run inside a <code>%%bash</code> cell (with piped sample input for <code>cin</code>).`
+    ]) + `<div class="run-tip"><strong>Recommendation:</strong> For interactive C++ programs using <code>cin &gt;&gt;</code>, compiling in <strong>VS Code Terminal</strong> or <strong>Jupyter Terminal</strong> gives the smoothest input experience.</div>`;
+
+    return { badge: 'C++ • DAA / Algorithms', vscodeHtml, jupyterHtml };
+  }
+
+  // 4. Java / Spring Boot (CCT)
   if (pathLower.includes('cct-practical') || title.toLowerCase().includes('.java')) {
     return {
       badge: 'Java • Spring Boot',
@@ -364,7 +386,7 @@ function buildRunGuideData(title, codeText) {
       ]) + `<div class="run-tip"><strong>ARFF Syntax Tip:</strong> Make sure there are no trailing spaces or missing commas in <code>@data</code> rows when loading into Weka.</div>`,
       jupyterHtml: makeStepsHTML([
         `Save the copied content as <code>${escapeHTML(arffFile)}</code> in the same directory as your Jupyter Notebook.`,
-        `Install <code>scipy</code> and <code>pandas</code> if needed:${makeCmdBox('!pip install scipy pandas scikit-learn')}`,
+        `Install <code>scipy</code> and <code>pandas</code> into the active Jupyter kernel if needed:${makeCmdBox('%pip install scipy pandas scikit-learn')}`,
         `Load and inspect the <code>.arff</code> dataset directly inside a Python cell:${makeCmdBox(`from scipy.io import arff\nimport pandas as pd\n\ndata, meta = arff.loadarff("${arffFile}")\ndf = pd.DataFrame(data)\ndf.head()`)}`
       ]) + `<div class="run-tip"><strong>Tip:</strong> For Weka-specific outputs (J48 tree / Apriori rules), load the saved <code>.arff</code> file directly in Weka Explorer.</div>`
     };
